@@ -224,6 +224,9 @@ def load_manual(res):
         except (ValueError, KeyError):
             continue
         name = r['name'].strip()
+        url = (r.get('url') or '').strip()
+        if url.startswith('https://'):  # PC에서 읽은 상품 주소
+            LINKS.setdefault(pn, []).append(([name, f'{price:,}'], url))
         d = res.setdefault(pn, {})
         if name not in d or price < d[name]:
             d[name] = price
