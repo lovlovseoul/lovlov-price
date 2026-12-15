@@ -34,10 +34,10 @@ details{border-top:1px solid var(--line);padding-top:12px;font-size:14px}summary
 <p class="sub">상품마다 플랫폼별 판매가를 보여줍니다. 초록색이 가장 싼 곳이고, — 는 읽은 가격이 없는 곳입니다.</p>
 <div class="filters"><input id="q" type="search" placeholder="상품명 검색" autocomplete="off">
 <select id="view"><option value="all">전체 상품</option><option value="tie">최저가 겹침</option><option value="single">단독 최저가</option><option value="wide">가격 차이 큰 상품</option></select>
-<select id="sort"><option value="count">판매처 많은 순</option><option value="name">이름순</option><option value="low">최저가 낮은 순</option><option value="gap">가격 차이 큰 순</option></select>
+<select id="sort"><option value="low">최저가 낮은 순</option><option value="dc">할인율 높은 순</option><option value="count">판매처 많은 순</option><option value="name">이름순</option><option value="gap">가격 차이 큰 순</option></select>
 <span class="count" id="shown"></span></div>
 <div class="list" id="list"></div></section>
-<section id="sec2" class="hide"><h2>플랫폼별 최저가 상품</h2><p class="sub">고른 플랫폼이 다른 플랫폼보다 가장 싼 상품입니다. 공동 최저가는 “같은 가격”으로 따로 표시합니다. 차이가 큰 순서로 보여줍니다.</p><div class="chips" id="chips"></div><div class="list" id="list2"></div></section>
+<section id="sec2" class="hide"><h2>플랫폼별 최저가 상품</h2><p class="sub">고른 플랫폼이 다른 플랫폼보다 가장 싼 상품입니다. 공동 최저가는 “같은 가격”으로 따로 표시합니다. </p><div class="chips" id="chips"></div><div class="filters"><select id="sort2"><option value="low">최저가 낮은 순</option><option value="dc">할인율 높은 순</option><option value="diff">가격 차이 큰 순</option></select></div><div class="list" id="list2"></div></section>
 <details><summary>읽어 온 방식과 한계</summary>
 <p>각 플랫폼의 로브로브 브랜드 페이지에 로그인 없이 보이는 상품명과 판매가를 읽었습니다. 쿠폰, 카드 할인, 회원 혜택은 반영하지 않았습니다.</p>
 <p>같은 상품은 상품명으로 묶었습니다. 앞 문구, 색상, 띄어쓰기 차이는 무시했고 일부 영문명은 한글명과 연결했습니다. 비슷한 이름의 다른 상품이 묶이거나 빠졌을 수 있습니다.</p></details>
@@ -58,14 +58,14 @@ async function init(){
  try{const t2=await (await fetch('thumbs29.csv?t='+Date.now(),{cache:'no-store'})).text();parseCSV(t2.trim()).slice(1).forEach(r=>{if(r[0]&&r[1])T2[r[0]]=r[1]})}catch(e){}
  $('when').textContent=new Intl.DateTimeFormat('ko-KR',{timeZone:'Asia/Seoul',month:'long',day:'numeric',hour:'numeric',minute:'2-digit'}).format(new Date(FETCHED));
  const m=new Map();for(const r of DATA){if(!m.has(r.k))m.set(r.k,{k:r.k,n:r.n,o:[]});m.get(r.k).o.push(r)}
- P=[...m.values()].filter(p=>p.o.length>1).map(p=>{const v=p.o.map(o=>o.v),min=Math.min(...v),max=Math.max(...v);const cheap=p.o.filter(o=>o.v===min).map(o=>o.p);return{...p,min,gap:(max-min)/min*100,cheap,tie:cheap.length>1}});
+ P=[...m.values()].filter(p=>p.o.length>1).map(p=>{const v=p.o.map(o=>o.v),min=Math.min(...v),max=Math.max(...v);const cheap=p.o.filter(o=>o.v===min).map(o=>o.p);const dc=Math.max(...p.o.filter(o=>o.v===min).map(o=>o.d));return{...p,min,dc,gap:(max-min)/min*100,cheap,tie:cheap.length>1}});
  render()}
 
 function mk(t,c,x){const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e}
 function render(){
  const q=$('q').value.replace(/\s+/g,'').toLowerCase(),view=$('view').value,sort=$('sort').value;
  const rows=P.filter(r=>(!q||r.k.includes(q)||r.n.replace(/\s+/g,'').toLowerCase().includes(q))&&(view==='all'||(view==='tie'&&r.tie)||(view==='single'&&!r.tie)||(view==='wide'&&r.gap>=10)));
- rows.sort({gap:(a,b)=>b.gap-a.gap,low:(a,b)=>a.min-b.min,count:(a,b)=>b.o.length-a.o.length||b.gap-a.gap,name:(a,b)=>a.n.localeCompare(b.n,'ko')}[sort]);
+ rows.sort({gap:(a,b)=>b.gap-a.gap,low:(a,b)=>a.min-b.min||b.dc-a.dc,dc:(a,b)=>b.dc-a.dc||a.min-b.min,count:(a,b)=>b.o.length-a.o.length||b.gap-a.gap,name:(a,b)=>a.n.localeCompare(b.n,'ko')}[sort]);
  $('shown').textContent=rows.length+'개 / 전체 '+P.length+'개';
  const L=$('list');if(!rows.length){L.replaceChildren(mk('div','empty','조건에 맞는 상품이 없습니다.'));return}
  L.replaceChildren(...rows.map(r=>{
@@ -75,7 +75,7 @@ function render(){
   const min=mk('div','min');min.append('최저 ',mk('b',null,fmt(r.min)),'원');if(r.tie)min.append(mk('span','pill','최저가 겹침'));
   mn.append(min,mk('div','meta','가장 싼 곳 '+r.cheap.join(' · ')));
   const w=mk('div','offers'),ul=mk('ul');const by=new Map(r.o.map(o=>[o.p,o]));
-  ORDER.forEach(n=>{const o=by.get(n),li=mk('li',!o?'none':o.v===r.min?'min':'');
+  const near=n=>by.get(n)||{v:Infinity,d:0};[...ORDER].sort((a,b)=>{const x=near(a),y=near(b);return x.v===y.v?y.d-x.d:x.v-y.v}).forEach(n=>{const o=by.get(n),li=mk('li',!o?'none':o.v===r.min?'min':'');
    if(o){const a=mk('a',null,n);a.href=o.u;a.target='_blank';a.rel='noopener noreferrer';const sp=mk('span','p',fmt(o.v)+'원');if(o.d){sp.append(mk('em','dc',' '+o.d+'%'))}li.append(a,sp)}
    else li.append(mk('span',null,n),mk('span','p','—'));ul.append(li)});
   w.append(ul);it.append(th,mn,w);return it}))}
@@ -83,7 +83,7 @@ function render(){
 let PF='29CM';
 function render2(){
  const chips=$('chips');chips.replaceChildren(...ORDER.map(n=>{const c=P.filter(r=>r.cheap.includes(n)).length;const b=mk('button','chip'+(n===PF?' on':''),n+' '+c);b.onclick=()=>{PF=n;render2()};return b}));
- const rows=P.filter(r=>r.cheap.includes(PF)).map(r=>{const rest=r.o.filter(o=>o.p!==PF).map(o=>o.v);const nxt=rest.length?Math.min(...rest):r.min;return{...r,nxt,diff:nxt-r.min}}).sort((a,b)=>b.diff-a.diff||a.n.localeCompare(b.n,'ko'));
+ const rows=P.filter(r=>r.cheap.includes(PF)).map(r=>{const rest=r.o.filter(o=>o.p!==PF).map(o=>o.v);const nxt=rest.length?Math.min(...rest):r.min;const d=(r.o.find(o=>o.p===PF)||{}).d||0;return{...r,nxt,d,diff:nxt-r.min}}).sort((a,b)=>({low:a.min-b.min||b.d-a.d,dc:b.d-a.d||a.min-b.min,diff:b.diff-a.diff}[$('sort2').value])||a.n.localeCompare(b.n,'ko'));
  const L=$('list2');if(!rows.length){L.replaceChildren(mk('div','empty',PF+'이(가) 최저가인 상품이 없습니다.'));return}
  L.replaceChildren(...rows.map(r=>{
   const it=mk('div','item'),th=mk('div','thumb',(T[r.k]||T2[r.k])?'':r.n.replace(/\s+/g,'').slice(0,4)),mn=mk('div');
@@ -94,5 +94,5 @@ function render2(){
   it.append(th,mn,w);return it}))}
 function tab(n){$('sec1').classList.toggle('hide',n!==1);$('sec2').classList.toggle('hide',n!==2);$('tab1').classList.toggle('on',n===1);$('tab2').classList.toggle('on',n===2);if(n===2)render2()}
 $('tab1').onclick=()=>tab(1);$('tab2').onclick=()=>tab(2);
-['q','view','sort'].forEach(i=>$(i).addEventListener(i==='q'?'input':'change',render));init();
+$('sort2').addEventListener('change',render2);['q','view','sort'].forEach(i=>$(i).addEventListener(i==='q'?'input':'change',render));init();
 </script></body></html>

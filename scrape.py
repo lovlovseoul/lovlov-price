@@ -87,6 +87,90 @@ def collect(page, url, need_brand=False, scroll_s=45, expect_scroll=True):
     return acc
 
 
+# ---- 상품별 주소 ----
+LINKS = {}  # platform -> [(카드 글자 줄들, 상품 주소)]
+LINK_JS = r"""([sel]) => {
+  const id = a => a.getAttribute('href');
+  return [...document.querySelectorAll(sel)].map(a => {
+    let c = a;
+    while (c.parentElement && new Set([...c.parentElement.querySelectorAll(sel)].map(id)).size === 1) c = c.parentElement;
+    return [a.getAttribute('href'), c.innerText];
+  });
+}"""
+WC_JS = """() => [...document.querySelectorAll('img[src*="/productimg/"]')].map(i => [i.getAttribute('src'), (i.alt || '').split(' - ').pop()])"""
+SSF_LIST = 'https://www.ssfshop.com/LOVLOV/main?dspCtgryNo=SFM&brandShopNo=BDMA19BBY&brndShopId=RTLVL&sortColumn=NEW_GOD_SEQ&serviceType=DSP&ctgrySectCd=GNRL_CTGRY&fitPsbYn=N&subBrndCtgryGodYn=Y&currentPage='
+LINK_SRC = {  # platform -> (목록 주소들, 링크 선택자)
+    '29CM': ([f'https://www.29cm.co.kr/store/brand/1572?brandId=1572&page={n}' for n in range(1, 9)], 'a[href*="/products/"], a[href*="/catalog/"]'),
+    '무신사': (['https://www.musinsa.com/brand/lovlov?gf=A'], 'a[href*="/products/"]'),
+    'W컨셉': (['https://display.wconcept.co.kr/search?keyword=%EB%A1%9C%EB%B8%8C%EB%A1%9C%EB%B8%8C&type=direct'], None),
+    '퀸잇': (['https://web.queenit.kr/brand/LOVLOV_SEOUL'], 'a[href*="/product/"]'),
+    '지그재그': (['https://zigzag.kr/lovlovseoul/search?keyword=%EB%A1%9C%EB%B8%8C%EB%A1%9C%EB%B8%8C'], 'a[href*="/catalog/products/"]'),
+    'SSF': ([SSF_LIST + str(n) for n in range(1, 8)], 'a[href*="goToProductDetail"]'),
+    '롯데온': ([PLAT['롯데온']], 'a[href*="/p/product/"]'),
+}
+
+
+def product_url(pn, href):
+    if pn == 'W컨셉':
+        m = re.search(r'/productimg/image/img\d+/\d+/(\d+)_', href)
+        return m and f'https://www.wconcept.co.kr/Product/{m.group(1)}'
+    if pn == 'SSF':
+        m = re.search(r"goToProductDetail\('[^']*',\s*'(\w+)'", href)
+        return m and f'https://www.ssfshop.com/LOVLOV/{m.group(1)}/good'
+    base = {'29CM': 'https://www.29cm.co.kr', '무신사': 'https://www.musinsa.com', '퀸잇': 'https://web.queenit.kr',
+            '지그재그': 'https://zigzag.kr', '롯데온': 'https://www.lotteon.com'}[pn]
+    return urllib.parse.urljoin(base, href)
+
+
+def grab_links(page, pn, sel):
+    """지금 열린 화면의 (카드 글자, 상품 주소)를 LINKS 에 모은다. 새로 늘어난 개수를 돌려준다."""
+    found = page.evaluate(WC_JS) if pn == 'W컨셉' else page.evaluate(LINK_JS, [sel])
+    have = {u for _, u in LINKS.setdefault(pn, [])}
+    n = 0
+    for href, text in found:
+        url = product_url(pn, href or '')
+        lines = [x.strip() for x in (text or '').split('\n') if x.strip()]
+        if url and lines and url not in have:
+            have.add(url); LINKS[pn].append((lines, url)); n += 1
+    return n
+
+
+def collect_links(page):
+    for pn, (urls, sel) in LINK_SRC.items():
+        t0 = time.time()
+        try:
+            for u in urls:
+                page.goto(u, wait_until='domcontentloaded', timeout=45000)
+                page.wait_for_timeout(3500)
+                total = stable = 0
+                while time.time() - t0 < 60:
+                    n = grab_links(page, pn, sel)
+                    total += n
+                    stable = 0 if n else stable + 1
+                    if stable > 8:
+                        break
+                    page.mouse.wheel(0, 1600)
+                    page.wait_for_timeout(600)
+                if not total:
+                    break
+        except Exception as e:  # 주소를 못 가져와도 가격 갱신은 계속한다
+            print('FAIL links', pn, repr(e)[:150])
+        print('links', pn, len(LINKS.get(pn, [])))
+
+
+def find_url(pn, k, price, raw=''):
+    """같은 상품의 주소 중 읽은 이름·가격이 맞는 것을 고른다. 없으면 None."""
+    best, score = None, -1
+    for lines, url in LINKS.get(pn, []):
+        names = [re.sub(r'^로브로브\s+', '', x) for x in lines]
+        if not any(not BAD.search(x) and key(clean(x)) == k for x in names):
+            continue
+        sc = 2 * (raw in names) + any(f'{price:,}' in x for x in lines)
+        if sc > score:
+            best, score = url, sc
+    return best
+
+
 def scrape_all():
     res = {}
     with sync_playwright() as pw:
@@ -115,6 +199,7 @@ def scrape_all():
             wconcept_fill(page, res)
         except Exception as e:
             print('FAIL wconcept_fill', repr(e)[:200])
+        collect_links(page)
         br.close()
     return res
 
@@ -273,6 +358,7 @@ def main():
     data = collections.defaultdict(dict)   # key -> platform -> price
     disc = collections.defaultdict(dict)   # key -> platform -> 할인율
     names = collections.defaultdict(collections.Counter)
+    raws = collections.defaultdict(dict)   # key -> platform -> 읽은 이름
     ok = []
     for pn, items in res.items():
         # 읽은 개수가 너무 적으면(차단·구조 변경) 그 플랫폼은 이전 값을 유지한다
@@ -297,6 +383,7 @@ def main():
             if pn not in data[k] or price < data[k][pn]:
                 data[k][pn] = price
                 disc[k][pn] = DISC.get((raw, price), '')
+                raws[k][pn] = raw
             if re.search(r'[가-힣]', d):
                 names[k][d] += 1
     # 유사 상품명 합치기: 같은 플랫폼에 겹치지 않고 이름이 매우 비슷하면 같은 상품으로 본다
@@ -313,20 +400,27 @@ def main():
         if best:
             print('FUZZY MERGE', b, '->', best, round(br, 2))
             data[best].update(data[b]); disc[best].update(disc.get(b, {}))
-            names[best].update(names[b]); del data[b]
+            names[best].update(names[b]); raws[best].update(raws.get(b, {})); del data[b]
         else:
             kept.append(b)
+    old_url = {(r['product_key'], p): r['shop_url'] for p, rs in old.items() for r in rs if r.get('shop_url') and r['shop_url'] != PLAT.get(p)}
     rows = []
     for k, pp in data.items():
         if len(pp) < 2:
             continue
         nm = names[k].most_common(1)[0][0] if names[k] else k
         for pn, price in pp.items():
-            rows.append(dict(product_key=k, name=nm, platform=pn, price=price, discount=disc[k].get(pn, ''), shop_url=PLAT[pn], fetched_at=now))
+            raw = raws[k].get(pn, '')
+            # 상품 주소를 못 찾으면 이전 주소, 그것도 없으면 브랜드 페이지
+            url = find_url(pn, key(clean(raw)) if raw else k, price, raw) or find_url(pn, k, price) or old_url.get((k, pn)) or PLAT[pn]
+            rows.append(dict(product_key=k, name=nm, platform=pn, price=price, discount=disc[k].get(pn, ''), shop_url=url, fetched_at=now))
     plats = {r['platform'] for r in rows}
     print('products', len({r['product_key'] for r in rows}), 'rows', len(rows), 'platforms', len(plats), 'fresh', ok)
     if len(rows) < 200 or len(plats) < 5 or len(ok) < 3:
         print('too little data, not writing'); sys.exit(1)
+    for pn in PLAT:
+        got = [r for r in rows if r['platform'] == pn]
+        print('product url', pn, sum(r['shop_url'] != PLAT[pn] for r in got), '/', len(got))
     with open('lovlov_prices.csv', 'w', newline='', encoding='utf-8') as f:
         w = csv.DictWriter(f, fieldnames=['product_key', 'name', 'platform', 'price', 'discount', 'shop_url', 'fetched_at'])
         w.writeheader(); w.writerows(rows)
