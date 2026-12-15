@@ -104,7 +104,6 @@ LINK_SRC = {  # platform -> (목록 주소들, 링크 선택자)
     '무신사': (['https://www.musinsa.com/brand/lovlov?gf=A'], 'a[href*="/products/"]'),
     'W컨셉': (['https://display.wconcept.co.kr/search?keyword=%EB%A1%9C%EB%B8%8C%EB%A1%9C%EB%B8%8C&type=direct'], None),
     '퀸잇': (['https://web.queenit.kr/brand/LOVLOV_SEOUL'], 'a[href*="/product/"]'),
-    '지그재그': (['https://zigzag.kr/lovlovseoul/search?keyword=%EB%A1%9C%EB%B8%8C%EB%A1%9C%EB%B8%8C'], 'a[href*="/catalog/products/"]'),
     'SSF': ([SSF_LIST + str(n) for n in range(1, 8)], 'a[href*="goToProductDetail"]'),
     '롯데온': ([PLAT['롯데온']], 'a[href*="/p/product/"]'),
 }
@@ -183,7 +182,7 @@ def scrape_all():
             '무신사': lambda: {},  # GitHub 서버에서는 쿠폰 반영가가 보여 정확하지 않아 읽지 않는다
             'W컨셉': lambda: collect(page, 'https://display.wconcept.co.kr/search?keyword=%EB%A1%9C%EB%B8%8C%EB%A1%9C%EB%B8%8C&type=direct', need_brand=True, scroll_s=60),
             '퀸잇': lambda: {},  # 사용자 PC의 Chrome으로 하루 3번 읽어 manual_prices.csv 로 올린다
-            '지그재그': lambda: collect(page, 'https://zigzag.kr/lovlovseoul/search?keyword=%EB%A1%9C%EB%B8%8C%EB%A1%9C%EB%B8%8C', need_brand=True, scroll_s=60),
+            '지그재그': lambda: {},  # 목록 가격이 쿠폰 적용가라서, PC에서 읽은 manual_prices.csv 를 쓴다
             'SSF': lambda: {},
             '롯데온': lambda: {},
         }
@@ -194,6 +193,7 @@ def scrape_all():
                 print('FAIL', name, repr(e)[:200])
                 res[name] = {}
             print(name, len(res[name]))
+        load_links()
         load_manual(res)
         try:
             wconcept_fill(page, res)
@@ -204,7 +204,16 @@ def scrape_all():
     return res
 
 
-MANUAL = ('무신사', '퀸잇', 'SSF', '롯데온')
+MANUAL = ('무신사', '퀸잇', '지그재그', 'SSF', '롯데온')
+
+
+def load_links():
+    """links.csv(platform,name,price,url): PC에서 모아 둔 상품 주소."""
+    try:
+        for r in csv.DictReader(open('links.csv', encoding='utf-8')):
+            LINKS.setdefault(r['platform'], []).append(([r['name'].strip()], r['url']))
+    except FileNotFoundError:
+        pass
 
 
 def load_manual(res):
