@@ -9,7 +9,7 @@ platform,name,price,discount,url
 무신사,PLEAST MINI SKIRT,28080,74,https://www.musinsa.com/products/4876145
 무신사,LOV SIGNATURE BALL CAP,28910,41,https://www.musinsa.com/products/4876149
 무신사,CANDYS LOVELY BLOUSE,48950,45,https://www.musinsa.com/products/5172885
-무신사,GLOW SOFT TANK,14690,41,https://www.musinsa.com/products/5172935
+무신사,GLOW SOFT TANK,22410,10,https://www.musinsa.com/products/5172935
 무신사,SPRINTY STRIPE SHORTS,36040,47,https://www.musinsa.com/products/5172957
 무신사,SUNNY EASE SHORTS,32860,47,https://www.musinsa.com/products/5172963
 무신사,SO BASIC T-SHIRT,26460,37,https://www.musinsa.com/products/5180601
@@ -188,8 +188,8 @@ platform,name,price,discount,url
 무신사,퍼 라인 엠에이원 자켓_CREAM,117600,30,https://www.musinsa.com/products/7879531
 무신사,샤기 리버시블 스트링 무스탕_MAUVE GREY,159460,33,https://www.musinsa.com/products/7887302
 무신사,빅 카라 부클 퍼 자켓_GREY,174250,15,https://www.musinsa.com/products/7887499
-무신사,코지 히트 밴딩 팬츠_GREY,45000,40,https://www.musinsa.com/products/7899341
-무신사,코지 히트 밴딩 팬츠_CHARCOAL,45000,40,https://www.musinsa.com/products/7899362
+무신사,코지 히트 밴딩 팬츠_GREY,63750,15,https://www.musinsa.com/products/7899341
+무신사,코지 히트 밴딩 팬츠_CHARCOAL,63750,15,https://www.musinsa.com/products/7899362
 퀸잇,코지 히트 밴딩 팬츠_CHARCOAL,50400,32,https://web.queenit.kr/product/29d39eb3147b562990dfd164b65ba2d6
 퀸잇,포그니 딥 브이 니트_GREY,69776,28,https://web.queenit.kr/product/a43e10e89425401c2f83437375683595
 퀸잇,포그니 딥 브이 니트_PURPLE,69776,28,https://web.queenit.kr/product/ebc5c37da879c8a4941767b62acc6eed
@@ -228,6 +228,7 @@ platform,name,price,discount,url
 퀸잇,에어리 스프링 코트 (3COL),184000,27,https://web.queenit.kr/product/12fc913fc8b788c08b818983fea2a434
 퀸잇,소프트 레이어 터틀 넥_(3color),40824,35,https://web.queenit.kr/product/ab99f3a603e2cd6d946eb14ddeae05d3
 퀸잇,레이어 슬릿 티_(3color),38232,35,https://web.queenit.kr/product/72878a5c1c0ebbf2574d2252223ce150
+퀸잇,이지 저지 스커트_MELANGE GREY,56960,36,https://web.queenit.kr/product/9af0290fd6aaaaf23803f39625f2310a
 퀸잇,멀티 카고 팬츠 (2COL),77280,44,https://web.queenit.kr/product/553cf55e5d0ee275fe3f2382ea2911ae
 퀸잇,[다연 PICK][기장선택가능] 글로시 벨벳 스커트_ASH BLACK,58880,36,https://web.queenit.kr/product/a2a1a0089f3a8793c297268af5d6c0c5
 퀸잇,루즈 네트 백_(2color),37760,36,https://web.queenit.kr/product/a562a64fba26be1b8fece9ccb925fbea
@@ -263,43 +264,173 @@ platform,name,price,discount,url
 퀸잇,에이라인 벨티드 스코트_(2color),101360,31,https://web.queenit.kr/product/081055251dfb2aae03081c7c38591527
 퀸잇,쏘 쿨 밴딩 팬츠 (2COL),51264,42,https://web.queenit.kr/product/e38e395eaa8183b4e0f806d36fc65fd3
 지그재그,[13차 리오더] 로브 빅 심볼 후디_(4color),75650,15,https://zigzag.kr/catalog/products/170952603
+지그재그,[25차 리오더] 쿨 스트라이프 티셔츠_(5color),60520,31,https://zigzag.kr/catalog/products/170953584
+지그재그,[22차리오더][컬러추가] 텐셀 에센셜 탑_(7color),50150,15,https://zigzag.kr/catalog/products/171037947
+지그재그,[소령 PICK] [8차 리오더] 뉴 로브 와이드 데님_(3COLOR),95040,12,https://zigzag.kr/catalog/products/171037987
+지그재그,[5차 리오더] 마카롱 린넨 셔츠_(3color),75460,23,https://zigzag.kr/catalog/products/171038126
 지그재그,이지 웜 바라클라바_(2color),43160,17,https://zigzag.kr/catalog/products/171038655
+지그재그,[단독][지구PICK][14차 리오더] 마이 애티튜드 니트 가디건 (S/S ver.)_(3color),39200,60,https://zigzag.kr/catalog/products/171038912
+지그재그,[8차 리오더] 조쉬 스트라이프 오버핏 티셔츠_(2color),58650,15,https://zigzag.kr/catalog/products/171038966
+지그재그,캐시미어 삭스_(5color),11280,6,https://zigzag.kr/catalog/products/171039116
+지그재그,데일리 삭스_(2color),11280,6,https://zigzag.kr/catalog/products/171039918
+지그재그,텐셀 홀터 넥 탑_(4color),30080,6,https://zigzag.kr/catalog/products/171042287
+지그재그,[5차 리오더] 비 마인 베어 티셔츠_(4color),37240,24,https://zigzag.kr/catalog/products/171042470
+지그재그,[12차 리오더] 마이 애티튜드 브이넥 니트_(4color),77420,20,https://zigzag.kr/catalog/products/171042608
+지그재그,로브 시그니처 볼캡_(3color),41650,15,https://zigzag.kr/catalog/products/171044644
+지그재그,데일리 스크런치_(2color),24650,15,https://zigzag.kr/catalog/products/171044809
+지그재그,심플 펀칭 삭스_(4color),7050,6,https://zigzag.kr/catalog/products/171044857
+지그재그,[지구PICK] 쏘 베이직 티셔츠_(6color),35700,15,https://zigzag.kr/catalog/products/171044922
+지그재그,소프트 틴트 삭스_(6color),7990,6,https://zigzag.kr/catalog/products/171045426
+지그재그,[20차 리오더] 마이 조이풀 셔츠_(5color),69700,15,https://zigzag.kr/catalog/products/171045537
+지그재그,[17차 리오더][기장선택가능] 쏘 쿨 밴딩 팬츠_(3color),72980,18,https://zigzag.kr/catalog/products/171045566
+지그재그,[2차 리오더] 조이풀 스트라이프 팬츠_OAT BLUE STRIPE,103500,9,https://zigzag.kr/catalog/products/171134068
+지그재그,[3차 리오더][기장선택가능] 데일리 브리즈 밴딩 팬츠_(4color),82950,20,https://zigzag.kr/catalog/products/171134147
+지그재그,[3차 리오더] 크로셰 쿨 밴딩 스커트_(2color),89610,13,https://zigzag.kr/catalog/products/171134359
+지그재그,[3차 리오더] 썬릿 스트라이프 셔츠_(2color),75330,18,https://zigzag.kr/catalog/products/171135014
+지그재그,클라우드 체크 셔츠_(2color),80910,13,https://zigzag.kr/catalog/products/171135623
+지그재그,[2차 리오더] 써머 슬럽 스트라이프 티_(3color),41870,20,https://zigzag.kr/catalog/products/171135740
+지그재그,컬러 팝 가디건_(3color),68730,13,https://zigzag.kr/catalog/products/171135943
+지그재그,소프트 브리즈 가디건_(4color),66360,16,https://zigzag.kr/catalog/products/171136172
+지그재그,에어 시어 윈드브레이커_SAND IVORY,127680,24,https://zigzag.kr/catalog/products/171136238
+지그재그,뮤즈 브이넥 탑_(3color),60030,13,https://zigzag.kr/catalog/products/171147788
+지그재그,플로우 하렘 팬츠_(2color),69700,15,https://zigzag.kr/catalog/products/171147816
+지그재그,멜팅 스커트_(2color),69520,12,https://zigzag.kr/catalog/products/171244467
+지그재그,라운드 버클 레더 벨트_(2color),53100,9,https://zigzag.kr/catalog/products/171289792
+지그재그,루즈 네트 백_(3color),50150,15,https://zigzag.kr/catalog/products/171289827
+지그재그,써머 레그워머_(3color),24650,15,https://zigzag.kr/catalog/products/171289831
+지그재그,레트로 스트라이프 립 티_(2color),58650,15,https://zigzag.kr/catalog/products/171289866
+지그재그,스트레이트 넥 슬립 탑_(2color),31960,6,https://zigzag.kr/catalog/products/171289883
+지그재그,아일렛 웨이브 로브 블라우스_IVORY,99440,12,https://zigzag.kr/catalog/products/171289888
+지그재그,크리스피 러플 블라우스_IVORY,124200,9,https://zigzag.kr/catalog/products/171289903
+지그재그,블루 스트라이프 러플 블라우스_BLUE STRIPE,137700,9,https://zigzag.kr/catalog/products/171289912
+지그재그,플라워 크로셰 니트 티_WHITE,53550,15,https://zigzag.kr/catalog/products/171289914
+지그재그,플라워 크로셰 레이어드 베스트_WHITE,73000,,https://zigzag.kr/catalog/products/171289937
+지그재그,쿨 터치 스트레치 링거 티_(2color),52200,9,https://zigzag.kr/catalog/products/171289941
+지그재그,플라워 자가드 서머 가디건_(2color),83300,15,https://zigzag.kr/catalog/products/171289944
 지그재그,페이즐리 패치워크 로브_NAVY,157920,6,https://zigzag.kr/catalog/products/171289947
+지그재그,블루 체크 파자마 팬츠_NAVY,100300,15,https://zigzag.kr/catalog/products/171289952
+지그재그,블루 체크 에이프런 슬립 드레스_NAVY,132720,16,https://zigzag.kr/catalog/products/171289954
+지그재그,아일렛 볼륨 블라우스_IVORY,96050,15,https://zigzag.kr/catalog/products/171289956
+지그재그,"[다연,서현 PICK] 소프트 스트레치 맥시 스커트_(2color)",87550,15,https://zigzag.kr/catalog/products/171289961
+지그재그,[다연PICK] 레이스 플루이드 새틴 스커트_(2color),112640,12,https://zigzag.kr/catalog/products/171289979
+지그재그,[2차 리오더] 스테이 웜 플리스,135150,15,https://zigzag.kr/catalog/products/171291901
 지그재그,[4차 리오더] 소프트 히트 레깅스_(2color),34580,8,https://zigzag.kr/catalog/products/171291903
 지그재그,코지 로브 자수 플리스_CHARCOAL,153000,15,https://zigzag.kr/catalog/products/171291916
+지그재그,[3차 리오더] 데일리 아카이브 트렌치 코트_(3color),216750,15,https://zigzag.kr/catalog/products/171291930
 지그재그,[지구PICK] [7차 리오더] 스노우블룸 집업,135290,17,https://zigzag.kr/catalog/products/171291938
+지그재그,[2차 리오더] 애티튜드 레이어 셔츠_(2color),102000,15,https://zigzag.kr/catalog/products/171291962
+지그재그,[3차 리오더] 오드리 드레스_BLACK,169840,12,https://zigzag.kr/catalog/products/171292006
 지그재그,울 코지 비니_(3color),33150,15,https://zigzag.kr/catalog/products/171292007
 지그재그,[8차 리오더] 웜 터치 릴렉스 조거_(4color),67150,15,https://zigzag.kr/catalog/products/171292022
+지그재그,치노 집업 점퍼_(2color),128620,41,https://zigzag.kr/catalog/products/171292040
+지그재그,[지구PICK][3차 리오더] 클래식 인디고 데님_INDIGO,83070,29,https://zigzag.kr/catalog/products/171292052
+지그재그,[8차 리오더] 윈터 쿨 스트라이프 티셔츠_(2color),75650,15,https://zigzag.kr/catalog/products/171292054
 지그재그,코지 슬릿 레그워머_(3color),34580,8,https://zigzag.kr/catalog/products/171292057
+지그재그,[5차 리오더] 이지 저지 스커트_2COLOR,75650,15,https://zigzag.kr/catalog/products/171292061
 지그재그,[4차 리오더] 윈터 조이풀 체크 셔츠,89250,15,https://zigzag.kr/catalog/products/171292195
+지그재그,[지구PICK][3차 리오더] 이지 투웨이 스웻 조거_(2color),70200,35,https://zigzag.kr/catalog/products/171292383
 지그재그,소프트 스트럭쳐 팬츠_MELANGE GREY,48300,65,https://zigzag.kr/catalog/products/171292402
+지그재그,[단독][5차 리오더] 코코아 체크 셔츠_BROWN,80850,23,https://zigzag.kr/catalog/products/171292413
 지그재그,[2차 리오더] 이지 랩 팬츠_BLACK,58220,29,https://zigzag.kr/catalog/products/171292428
 지그재그,체크 로브 코트,160650,15,https://zigzag.kr/catalog/products/171292449
 지그재그,더 러버스 로브,160650,15,https://zigzag.kr/catalog/products/171292501
 지그재그,스트라이프 코지 로브_(2color),160650,15,https://zigzag.kr/catalog/products/171292538
+지그재그,[2차 리오더] 퍼스트 모먼트 미니 드레스_(2color),142800,15,https://zigzag.kr/catalog/products/171292557
 지그재그,무스탕 트러커 햇_BROWN,39950,15,https://zigzag.kr/catalog/products/171292589
+지그재그,[서현PICK] 포멀 핀스트라이프 밴딩 팬츠_GREY,109020,20,https://zigzag.kr/catalog/products/171292594
+지그재그,[서현PICK] 소프트 조거 쇼츠_(2color),62410,20,https://zigzag.kr/catalog/products/171292638
+지그재그,핀스트라이프 레이스 트림 쇼츠_GREY STRIPE,70310,20,https://zigzag.kr/catalog/products/171292651
+지그재그,딥 브이넥 니트_(3color),64240,12,https://zigzag.kr/catalog/products/171292673
+지그재그,[지구PICK][3차 리오더] 리파인드 워크 자켓_IVORY,122400,19,https://zigzag.kr/catalog/products/171292685
+지그재그,트위스트 실루엣 롱 티_(3color),46750,15,https://zigzag.kr/catalog/products/171292688
+지그재그,[3차 리오더] 골든 트위드 자켓,190400,19,https://zigzag.kr/catalog/products/171292708
+지그재그,루즈 드롭 니트_(2color),79980,14,https://zigzag.kr/catalog/products/171292734
+지그재그,소프트 서머 체크 셔츠_(2color),93220,20,https://zigzag.kr/catalog/products/171292766
+지그재그,[5차 리오더] 라이트 브레이커 점퍼_2COLOR,151300,15,https://zigzag.kr/catalog/products/171292797
+지그재그,심플 체크 셔츠_(2color),93220,20,https://zigzag.kr/catalog/products/171292802
+지그재그,[3차 리오더] 루즈 슬럽 티_(3color),50150,15,https://zigzag.kr/catalog/products/171292822
+지그재그,[서현PICK] 소프트 집업 후디_(2color),117300,15,https://zigzag.kr/catalog/products/171292823
+지그재그,[3차 리오더] 모던 사파리 자켓_BLACK,210800,15,https://zigzag.kr/catalog/products/171292838
+지그재그,레이스 레이어드 슬립 탑_(2color),152880,8,https://zigzag.kr/catalog/products/171292852
+지그재그,[2차 리오더] 멀티 카고 팬츠_(2color),102120,26,https://zigzag.kr/catalog/products/171292864
+지그재그,[다연PICK][여름ver] 라이트 브리즈 점퍼_(2color),142800,15,https://zigzag.kr/catalog/products/171292878
+지그재그,[기장선택가능] 슬림 카프리 팬츠_BLACK,101120,20,https://zigzag.kr/catalog/products/171292911
+지그재그,[다연pick] [2차 리오더] 뉴 드레이핑 셔츠_(2color),94800,20,https://zigzag.kr/catalog/products/171292928
+지그재그,[투웨이] 올데이 워터 리펠런트 팬츠_(2color),112180,29,https://zigzag.kr/catalog/products/171292948
+지그재그,[다연pick][2차 리오더] 뉴 드레이핑 스커트_BLACK,85320,20,https://zigzag.kr/catalog/products/171292963
+지그재그,"엔벨로프 미니 월렛_(RED,OCEAN BLUE)",33440,12,https://zigzag.kr/catalog/products/171293052
+지그재그,"엔벨로프 미니 월렛_(BLACK, SILVER)",55440,12,https://zigzag.kr/catalog/products/171293113
+지그재그,[서현pick][2차 리오더] 오버핏 싱글 자켓_(2color),176080,29,https://zigzag.kr/catalog/products/171293122
+지그재그,라운드 코인 퍼스_(2color),22000,12,https://zigzag.kr/catalog/products/171293137
+지그재그,[2차 리오더] 오버핏 스트라이프 셔츠_BLUE STRIPE,78810,29,https://zigzag.kr/catalog/products/171293141
 지그재그,스웨이드 버킷햇_BROWN,35700,15,https://zigzag.kr/catalog/products/171293143
+지그재그,하프문 글라스 홀더_(2color),22000,12,https://zigzag.kr/catalog/products/171293152
+지그재그,[2차 리오더] 소프트 타이넥 니트_(3olor),58460,20,https://zigzag.kr/catalog/products/171293157
+지그재그,에이라인 벨티드 스코트_(2color),128760,13,https://zigzag.kr/catalog/products/171293187
+지그재그,[2차 리오더] 투웨이 셔링 드레스_(2color),136120,17,https://zigzag.kr/catalog/products/171293189
 지그재그,플러피 코지 머플러_(2color),46750,15,https://zigzag.kr/catalog/products/171293237
+지그재그,프렌치 카라 드레스_WHITE,127980,20,https://zigzag.kr/catalog/products/171293238
+지그재그,[2차 리오더] 소프트 볼륨 블라우스,112050,17,https://zigzag.kr/catalog/products/171293239
+지그재그,[2차 리오더] 러블리 코튼 스커트_WHITE,108800,15,https://zigzag.kr/catalog/products/171293284
 지그재그,플러피 테일 머플러_GREY,49300,15,https://zigzag.kr/catalog/products/171293287
+지그재그,심플 엣지 드레스_(2color),138250,20,https://zigzag.kr/catalog/products/171293307
 지그재그,[지구PICK][3차 리오더] 마이 웜 베스트_(리버시블),116920,26,https://zigzag.kr/catalog/products/171293349
 지그재그,[4차 리오더] 스노우퍼 블루종_LIGHT BEIGE,127400,30,https://zigzag.kr/catalog/products/171293376
 지그재그,[지구PICK][13차 리오더] 마이 시어링 무스탕,318980,18,https://zigzag.kr/catalog/products/171293437
+지그재그,[7차 리오더] 조이풀 체크 셔츠_(2color),81600,15,https://zigzag.kr/catalog/products/171295069
+지그재그,[6차 리오더] 슬림코드 커브드 팬츠_(2color),108800,15,https://zigzag.kr/catalog/products/171295211
+지그재그,[4차 리오더] 소프트 스트라이프 티_(2color),50150,15,https://zigzag.kr/catalog/products/171295393
+지그재그,[보트넥 추가][3차 리오더] 릴렉스 타임 티셔츠_(2color),50150,15,https://zigzag.kr/catalog/products/171296186
 지그재그,[9차 리오더] 마이 시그니처 니트_(5color),77420,20,https://zigzag.kr/catalog/products/171296237
-지그재그,갱스부르 시어링 무스탕 베스트,345000,0,https://zigzag.kr/catalog/products/171304482
+지그재그,써머베일 가디건_(3color),67150,15,https://zigzag.kr/catalog/products/171297993
+지그재그,갱스부르 시어링 무스탕 베스트,345000,,https://zigzag.kr/catalog/products/171304482
+지그재그,"[다연,서현 PICK][컬러 추가] 미드웨이 립 탱크_(6color)",28800,9,https://zigzag.kr/catalog/products/171304570
+지그재그,스프린티 스트라이프 쇼츠_(2color),51680,24,https://zigzag.kr/catalog/products/171304623
+지그재그,써니 이지 쇼츠_(2color),47120,24,https://zigzag.kr/catalog/products/171304654
+지그재그,[인플 PICK][7차 리오더] 마이 모먼트 스웨이드 봄버_BROWN,193800,15,https://zigzag.kr/catalog/products/171401988
 지그재그,[단독] 마이 시그니처 니트_OATMEAL,76440,21,https://zigzag.kr/catalog/products/171699592
+지그재그,[지구PICK][3차 리오더] 마이 모먼트 스웨이드 봄버_CREAM,193800,15,https://zigzag.kr/catalog/products/171700646
 지그재그,[단독] 레이어 카라 니트_YELLOW,79050,15,https://zigzag.kr/catalog/products/171724495
+지그재그,[단독] 마이 젠틀 가디건_RED,62300,30,https://zigzag.kr/catalog/products/171724507
+지그재그,프렌치 러플 블라우스_NAVY,70550,15,https://zigzag.kr/catalog/products/171732342
+지그재그,모던 하이넥 점퍼_BLACK,168300,15,https://zigzag.kr/catalog/products/171771141
+지그재그,[지민PICK] 헤리티지 워크자켓_(2color),155550,15,https://zigzag.kr/catalog/products/171771730
+지그재그,[이환PICK][4차 리오더] 프렌치 트위드 자켓_BLACK,202300,15,https://zigzag.kr/catalog/products/171772548
+지그재그,빈티지 크랙 레더 봄버_BLACK,176800,15,https://zigzag.kr/catalog/products/171773378
+지그재그,[지구PICK][3차 리오더] 프렌치 트위드 자켓_CREAM,202300,15,https://zigzag.kr/catalog/products/171774895
 지그재그,파인 스트라이프 실켓 티_(3color),58480,14,https://zigzag.kr/catalog/products/171775901
+지그재그,멀티 스트라이프 피케 티_PINK,88580,14,https://zigzag.kr/catalog/products/171777290
+지그재그,멀티 스트라이프 피케 티_GREY,87550,15,https://zigzag.kr/catalog/products/171777557
+지그재그,레트로 스트라이프 피케 티_MINT,90300,14,https://zigzag.kr/catalog/products/171777744
+지그재그,소프트 히트 티_(3color),47300,14,https://zigzag.kr/catalog/products/171779468
 지그재그,소프트 레이어 터틀 넥_(3color),54180,14,https://zigzag.kr/catalog/products/171780696
 지그재그,레이어 슬릿 티_(3color),47790,18,https://zigzag.kr/catalog/products/171781009
+지그재그,[유주PICK] 랩 브이넥 니트 티_(2color),74400,19,https://zigzag.kr/catalog/products/171783075
+지그재그,컷아웃 숄더 드레이핑 니트_(2color),79050,15,https://zigzag.kr/catalog/products/171784531
+지그재그,[다연 PICK][기장선택가능] 글로시 벨벳 스커트_ASH BLACK,78200,15,https://zigzag.kr/catalog/products/171787030
 지그재그,컬러 라인 가디건_(2color),67150,15,https://zigzag.kr/catalog/products/171787843
+지그재그,실키 볼륨 블라우스_(2color),88580,14,https://zigzag.kr/catalog/products/171788385
+지그재그,아티잔 워크 카고 팬츠_(2color),87000,26,https://zigzag.kr/catalog/products/171789022
+지그재그,헤리티지 트윌 치노 팬츠_(2color),95040,12,https://zigzag.kr/catalog/products/171789798
+지그재그,아티잔 러플 블라우스_BLUE CHECK,92880,14,https://zigzag.kr/catalog/products/171790233
+지그재그,웜 파인 체크 셔츠_BEIGE,81600,15,https://zigzag.kr/catalog/products/171790656
+지그재그,웜 파인 체크 셔츠_BLACK,81600,15,https://zigzag.kr/catalog/products/171790868
+지그재그,[다연PICK][4차 리오더][리뉴얼] 프렌치 워크 자켓_(2color),156400,15,https://zigzag.kr/catalog/products/171852658
+지그재그,[5차 리오더] 어텐션 팬츠_BLACK,63360,12,https://zigzag.kr/catalog/products/171878430
 지그재그,웜 립 하렘 팬츠_(2color),83300,15,https://zigzag.kr/catalog/products/171878784
 지그재그,[지구 PICK] [3차 리오더] 마이 웜 베스트_(리버시블),124820,20,https://zigzag.kr/catalog/products/171878792
 지그재그,[9차 리오더] 마이 시그니처 니트_(3color),77420,20,https://zigzag.kr/catalog/products/171878793
 지그재그,레이어 카라 니트_(2color),79050,15,https://zigzag.kr/catalog/products/171895205
+지그재그,마이 젠틀 가디건_CHARCOAL,72980,18,https://zigzag.kr/catalog/products/171895241
+지그재그,더블 레이어 버튼 후디_GREY,75650,15,https://zigzag.kr/catalog/products/171895685
 지그재그,"[지구,다연PICK][컬러 추가][10차 리오더] 100% 울 브이넥 니트_(8color)",120350,17,https://zigzag.kr/catalog/products/171923611
+지그재그,마이 젠틀 가디건_WHITE,72980,18,https://zigzag.kr/catalog/products/172003181
+지그재그,언발란스 랩 체크 셔츠_GREY,79050,15,https://zigzag.kr/catalog/products/172003208
+지그재그,[5차 리오더] 코코아 체크 셔츠_BLUE,89250,15,https://zigzag.kr/catalog/products/172043277
 지그재그,[시온PICK][울100] 오웬 울 하프코트_MELANGE GREY,250560,13,https://zigzag.kr/catalog/products/172047796
 지그재그,하프넥 리버시블 무스탕_BLACK,230230,8,https://zigzag.kr/catalog/products/172047950
 지그재그,버튼 져지 롱 스커트_DEEP PURPLE,83600,12,https://zigzag.kr/catalog/products/172048050
+지그재그,에센셜 보트넥 롱 슬리브_3COLOR,53000,23,https://zigzag.kr/catalog/products/172048187
 지그재그,[BEST🩷] 플러쉬 퍼 하프 코트_OATMEAL BEIGE,192700,6,https://zigzag.kr/catalog/products/172048507
 지그재그,버튼 져지 롱 스커트_CHARCOAL,83600,12,https://zigzag.kr/catalog/products/172083722
 지그재그,프로스트 하이넥 무스탕_ASH GREY,225680,8,https://zigzag.kr/catalog/products/172086718
@@ -312,41 +443,67 @@ platform,name,price,discount,url
 지그재그,[승주PICK] 마이 시어링 무스탕_ASH GREY,318980,18,https://zigzag.kr/catalog/products/172093260
 지그재그,스노우블룸 집업_IVORY,135290,17,https://zigzag.kr/catalog/products/172093371
 지그재그,소프트 레이스 탑_LIGHT BEIGE,89250,15,https://zigzag.kr/catalog/products/172093673
+지그재그,소프트 레이스 탑_CHARCOAL,89250,15,https://zigzag.kr/catalog/products/172093706
+지그재그,마이 애티튜드 브이 가디건_PURPLE,80910,13,https://zigzag.kr/catalog/products/172093838
+지그재그,마이 애티튜드 브이 가디건_MELANGE GREY,79050,15,https://zigzag.kr/catalog/products/172093896
 지그재그,마이 애티튜드 브이 가디건_WINE,80910,13,https://zigzag.kr/catalog/products/172093910
+지그재그,무디 투웨이 니트_IVORY,85260,13,https://zigzag.kr/catalog/products/172149505
 지그재그,플럼 딥 브이넥 니트_WINE,69520,12,https://zigzag.kr/catalog/products/172326463
 지그재그,풀 블룸 새틴 미디 스커트_BROWN,85260,13,https://zigzag.kr/catalog/products/172326583
 지그재그,풀 블룸 새틴 미디 스커트_CREAM,85260,13,https://zigzag.kr/catalog/products/172326600
 지그재그,드레이프 오프숄더 니트_IVORY,73950,13,https://zigzag.kr/catalog/products/172481279
 지그재그,드레이프 오프숄더 니트_PURPLE,73950,13,https://zigzag.kr/catalog/products/172481331
+지그재그,컷 아웃 플로우 티_MELANGE GREY,48720,13,https://zigzag.kr/catalog/products/172481548
+지그재그,더블 레이어 버튼 후디_IVORY,75650,15,https://zigzag.kr/catalog/products/172481844
+지그재그,더블 레이어 버튼 후디_BLACK,75650,15,https://zigzag.kr/catalog/products/172482013
 지그재그,멀티 레이스 케미 탑_WHITE,50960,8,https://zigzag.kr/catalog/products/172734099
 지그재그,[BEST][단독✨] 멀티 버튼 숏 슬리브 니트_MELANGE GREY,54400,19,https://zigzag.kr/catalog/products/172734485
-지그재그,울 블렌디드 와이드 니트 조거 팬츠_2COLOR,84480,12,https://zigzag.kr/catalog/products/172734599
+지그재그,울 블렌디드 와이드 니트 조거 팬츠_CREAM,84480,12,https://zigzag.kr/catalog/products/172734599
 지그재그,빈티지 와플 래글런 티_WINE,58410,1,https://zigzag.kr/catalog/products/172734724
 지그재그,빅 카라 부클 퍼 자켓_YELLOW,186550,8,https://zigzag.kr/catalog/products/172734753
 지그재그,"[직진][지구,다연PICK][컬러 추가][10차 리오더] 100% 울 브이넥 니트_(8color)",127600,12,https://zigzag.kr/catalog/products/172739938
+지그재그,[직진]컷아웃 숄더 드레이핑 니트_(2color),83700,9,https://zigzag.kr/catalog/products/172739949
 지그재그,[직진]이지 웜 바라클라바_(2color),40560,21,https://zigzag.kr/catalog/products/172739955
+지그재그,[직진]플로우 하렘 팬츠_(2color),73800,9,https://zigzag.kr/catalog/products/172739979
 지그재그,[직진][이환PICK][4차 리오더] 프렌치 트위드 자켓_BLACK,190400,19,https://zigzag.kr/catalog/products/172739983
 지그재그,[직진]버튼 져지 롱 스커트_CHARCOAL,89300,6,https://zigzag.kr/catalog/products/172739984
+지그재그,[직진][지구PICK][3차 리오더] 프렌치 트위드 자켓_CREAM,190400,19,https://zigzag.kr/catalog/products/172739985
+지그재그,[직진][3차 리오더] 데일리 아카이브 트렌치 코트_(3color),229500,9,https://zigzag.kr/catalog/products/172739987
+지그재그,[직진][다연PICK][4차 리오더][리뉴얼] 프렌치 워크 자켓_(2color),165600,9,https://zigzag.kr/catalog/products/172739988
+지그재그,[직진][3차 리오더] 골든 트위드 자켓,178500,25,https://zigzag.kr/catalog/products/172739989
 지그재그,[직진][지민PICK] 헤리티지 워크자켓_(2color),164700,9,https://zigzag.kr/catalog/products/172739992
 지그재그,[지구PICK][단독] 🧸테디 후드 집업_MILKY BEIGE,84280,14,https://zigzag.kr/catalog/products/172739994
+지그재그,[직진][7차 리오더] 조이풀 체크 셔츠_(2color),86400,9,https://zigzag.kr/catalog/products/172739999
+지그재그,[직진][다연PICK] 레이스 플루이드 새틴 스커트_(2color),112640,12,https://zigzag.kr/catalog/products/172740000
 지그재그,[직진]레이어 카라 니트_(2color),83700,9,https://zigzag.kr/catalog/products/172740018
 지그재그,[직진][단독] 레이어 카라 니트_YELLOW,74400,19,https://zigzag.kr/catalog/products/172740019
 지그재그,[직진]레이어 슬릿 티_(3color),44840,24,https://zigzag.kr/catalog/products/172740021
 지그재그,[직진]루즈 드롭 니트_(2color),84630,8,https://zigzag.kr/catalog/products/172740023
 지그재그,[직진][13차 리오더] 로브 빅 심볼 후디_(4color),80100,9,https://zigzag.kr/catalog/products/172740024
+지그재그,[직진]로브 시그니처 볼캡_(3color),41650,15,https://zigzag.kr/catalog/products/172740026
 지그재그,[직진][3차 리오더] 모던 사파리 자켓_BLACK,223200,9,https://zigzag.kr/catalog/products/172740029
 지그재그,[직진]모엘 하이넥 울 롱 코트_MELANGE GREY,258490,6,https://zigzag.kr/catalog/products/172740032
+지그재그,[직진]무디 투웨이 니트_IVORY,91140,6,https://zigzag.kr/catalog/products/172740034
+지그재그,[직진][단독][지구PICK][14차 리오더] 마이 애티튜드 니트 가디건 (S/S ver.)_(3color),37240,62,https://zigzag.kr/catalog/products/172740035
 지그재그,[직진]마이 애티튜드 브이 가디건_WINE,86490,6,https://zigzag.kr/catalog/products/172740038
+지그재그,[직진]마이 애티튜드 브이 가디건_MELANGE GREY,74400,19,https://zigzag.kr/catalog/products/172740039
+지그재그,[직진]마이 애티튜드 브이 가디건_PURPLE,86490,6,https://zigzag.kr/catalog/products/172740042
+지그재그,[직진][지구PICK][3차 리오더] 마이 모먼트 스웨이드 봄버_CREAM,205200,9,https://zigzag.kr/catalog/products/172740044
+지그재그,[직진][인플 PICK][7차 리오더] 마이 모먼트 스웨이드 봄버_BROWN,205200,9,https://zigzag.kr/catalog/products/172740045
 지그재그,[직진][단독] 마이 시그니처 니트_OATMEAL,72520,26,https://zigzag.kr/catalog/products/172740048
 지그재그,[직진][9차 리오더] 마이 시그니처 니트_(3color),77420,20,https://zigzag.kr/catalog/products/172740052
+지그재그,[블랙 직잭단독][BEST🩷][직진][다연PICK] 스컬프트 드레이핑 니트_(4color),63750,15,https://zigzag.kr/catalog/products/172740055
 지그재그,[직진][지구PICK] [7차 리오더] 스노우블룸 집업,143440,12,https://zigzag.kr/catalog/products/172740056
 지그재그,[직진]스노우블룸 집업_IVORY,143440,12,https://zigzag.kr/catalog/products/172740057
 지그재그,[직진][4차 리오더] 스노우퍼 블루종_LIGHT BEIGE,120120,34,https://zigzag.kr/catalog/products/172740059
+지그재그,[직진]웜 파인 체크 셔츠_BLACK,86400,9,https://zigzag.kr/catalog/products/172740063
+지그재그,[직진]웜 파인 체크 셔츠_BEIGE,86400,9,https://zigzag.kr/catalog/products/172740064
 지그재그,[직진][4차 리오더] 윈터 조이풀 체크 셔츠,94500,9,https://zigzag.kr/catalog/products/172740069
 지그재그,[직진][8차 리오더] 윈터 쿨 스트라이프 티셔츠_(2color),80100,9,https://zigzag.kr/catalog/products/172740070
 지그재그,[단독] 허니 카멜 무스탕 리버시블 플러피 퍼 백_HONEY CAMEL,34650,23,https://zigzag.kr/catalog/products/172752504
 지그재그,미니 플라워 레이어드 티_IVORY,47520,12,https://zigzag.kr/catalog/products/172758435
 지그재그,포그니 딥 브이넥 니트_PURPLE,92120,6,https://zigzag.kr/catalog/products/172762419
+지그재그,포그니 딥 브이넥 니트_GREY,92120,6,https://zigzag.kr/catalog/products/172762437
 지그재그,[직진]빅 카라 부클 퍼 자켓_2COLOR,196800,4,https://zigzag.kr/catalog/products/173223554
 지그재그,[BEST][직진][단독✨] 멀티 버튼 숏 슬리브 니트_MELANGE GREY,51000,25,https://zigzag.kr/catalog/products/173223566
 지그재그,소프트 허그 삭스_(4color),7990,6,https://zigzag.kr/catalog/products/173364152
@@ -356,12 +513,15 @@ platform,name,price,discount,url
 지그재그,코지 히트 밴딩 팬츠_CHARCOAL,58500,21,https://zigzag.kr/catalog/products/173574413
 지그재그,[직진]코지 히트 밴딩 팬츠_CHARCOAL,55000,26,https://zigzag.kr/catalog/products/173736105
 지그재그,[직진]코지 히트 밴딩 팬츠_GREY,55000,26,https://zigzag.kr/catalog/products/173736106
-지그재그,러브 퍼 클립 머플러_(4color),56000,0,https://zigzag.kr/catalog/products/173767979
-지그재그,롱 터치 니트 글러브즈_(4color),42000,0,https://zigzag.kr/catalog/products/173768390
-지그재그,리본 플리스 레그 워머_2COLOR,39000,0,https://zigzag.kr/catalog/products/173769021
-지그재그,빅 카라 부클 퍼 자켓_GREY,205000,0,https://zigzag.kr/catalog/products/173999154
-지그재그,[11차리오더] 노르딕 리파인 점퍼_(2color),168000,0,https://zigzag.kr/catalog/products/174005840
-지그재그,미니 플라워 레이어드 티_LIGHT GREY,54000,0,https://zigzag.kr/catalog/products/174007448
+지그재그,러브 퍼 클립 머플러_(4color),56000,,https://zigzag.kr/catalog/products/173767979
+지그재그,롱 터치 니트 글러브즈_(4color),42000,,https://zigzag.kr/catalog/products/173768390
+지그재그,리본 플리스 레그 워머_2COLOR,39000,,https://zigzag.kr/catalog/products/173769021
+지그재그,빅 카라 부클 퍼 자켓_GREY,205000,,https://zigzag.kr/catalog/products/173999154
+지그재그,멀티 레이스 케미 탑_BLACK,56000,,https://zigzag.kr/catalog/products/174003710
+지그재그,[11차리오더] 노르딕 리파인 점퍼_(2color),168000,,https://zigzag.kr/catalog/products/174005840
+지그재그,미니 플라워 레이어드 티_LIGHT GREY,54000,,https://zigzag.kr/catalog/products/174007448
+지그재그,빈티지 와플 래글런 티_BLUE,59000,,https://zigzag.kr/catalog/products/174007660
+지그재그,울 블렌디드 와이드 니트 조거 팬츠_GREY,96000,,https://zigzag.kr/catalog/products/174037239
 SSF,딥 후드 퍼 파카_BLACK(FAUX),150930,30,https://www.ssfshop.com/LOVLOV/GR1M26101558430/good
 SSF,밀키 블룸 퍼 자켓_CREAM BEIGE(FAUX),143910,30,https://www.ssfshop.com/LOVLOV/GR1M26101558434/good
 SSF,플러쉬 퍼 하프 코트_OATMEAL BEIGE(FAUX),143910,30,https://www.ssfshop.com/LOVLOV/GR1M26101558436/good
@@ -422,141 +582,141 @@ SSF,썬릿 스트라이프 셔츠_(2color),54400,42,https://www.ssfshop.com/LOVL
 SSF,클라우드 체크 셔츠_(2color),59420,36,https://www.ssfshop.com/LOVLOV/GR1M26072254938/good
 SSF,써머 슬럽 스트라이프 티_(3color),30520,42,https://www.ssfshop.com/LOVLOV/GR1M26072254936/good
 SSF,뮤즈 브이넥 탑_(3color),44090,36,https://www.ssfshop.com/LOVLOV/GR1M26072254942/good
-SSF,조이풀 스트라이프 팬츠_OAT BLUE STRIPE,77620,33,https://www.ssfshop.com/LOVLOV/GR1M26072254941/good
-SSF,컬러 팝 가디건_(3color),50480,36,https://www.ssfshop.com/LOVLOV/GR1M26072254935/good
-SSF,소프트 서머 체크 셔츠_(2color),71150,40,https://www.ssfshop.com/LOVLOV/GR1M26060115571/good
-SSF,라운드 코인 퍼스_(2color),17100,32,https://www.ssfshop.com/LOVLOV/GR1M26061022299/good
-SSF,"엔벨로프 미니 월렛_(RED,OCEAN BLUE)",25990,32,https://www.ssfshop.com/LOVLOV/GR1M26061022311/good
-SSF,하프문 글라스 홀더_(2color),17100,32,https://www.ssfshop.com/LOVLOV/GR1M26061022294/good
-SSF,"엔벨로프 미니 월렛_(BLACK, SILVER)",43090,32,https://www.ssfshop.com/LOVLOV/GR1M26061022303/good
-SSF,[다연PICK][여름ver] 라이트 브리즈 점퍼_(2color),110370,34,https://www.ssfshop.com/LOVLOV/GR1M26060115448/good
-SSF,루즈 드롭 니트_(2color),61930,33,https://www.ssfshop.com/LOVLOV/GR1M26060115477/good
-SSF,[서현PICK] 소프트 집업 후디_(2color),90660,34,https://www.ssfshop.com/LOVLOV/GR1M26060115588/good
-SSF,[서현PICK] 소프트 조거 쇼츠_(2color),48340,39,https://www.ssfshop.com/LOVLOV/GR1M26060115556/good
-SSF,트위스트 실루엣 롱 티_(3color),36130,34,https://www.ssfshop.com/LOVLOV/GR1M26060115607/good
-SSF,핀스트라이프 레이스 트림 쇼츠_GREY STRIPE,54460,39,https://www.ssfshop.com/LOVLOV/GR1M26060115516/good
-SSF,페이즐리 패치워크 로브_NAVY,114910,32,https://www.ssfshop.com/LOVLOV/GR1M26052007364/good
-SSF,플라워 자가드 서머 가디건_(2color),59970,39,https://www.ssfshop.com/LOVLOV/GR1M26052007349/good
-SSF,블루 스트라이프 러플 블라우스_BLUE STRIPE,100520,34,https://www.ssfshop.com/LOVLOV/GR1M26052007210/good
-SSF,아일렛 웨이브 로브 블라우스_IVORY,72200,36,https://www.ssfshop.com/LOVLOV/GR1M26052007306/good
-SSF,블루 체크 에이프런 슬립 드레스_NAVY,95270,40,https://www.ssfshop.com/LOVLOV/GR1M26052007189/good
-SSF,스트레이트 넥 슬립 탑_(2color),23250,32,https://www.ssfshop.com/LOVLOV/GR1M26052007383/good
-SSF,심플 체크 셔츠_(2color),71150,40,https://www.ssfshop.com/LOVLOV/GR1M26052007388/good
-SSF,크리스피 러플 블라우스_IVORY,93150,33,https://www.ssfshop.com/LOVLOV/GR1M26052007222/good
-SSF,[기장선택가능] 슬림 카프리 팬츠_BLACK,78330,39,https://www.ssfshop.com/LOVLOV/GR1M26052007401/good
-SSF,쿨 터치 스트레치 링거 티_(2color),39150,33,https://www.ssfshop.com/LOVLOV/GR1M26052007219/good
-SSF,아일렛 볼륨 블라우스_IVORY,69150,39,https://www.ssfshop.com/LOVLOV/GR1M26052007284/good
-SSF,플라워 크로셰 니트 티_WHITE,38550,39,https://www.ssfshop.com/LOVLOV/GR1M26052007328/good
-SSF,블루 체크 파자마 팬츠_NAVY,72210,39,https://www.ssfshop.com/LOVLOV/GR1M26052007198/good
-SSF,레트로 스트라이프 립 티_(2color),42220,39,https://www.ssfshop.com/LOVLOV/GR1M26052007372/good
-SSF,딥 브이넥 니트_(2color),49930,32,https://www.ssfshop.com/LOVLOV/GR1M26051197019/good
-SSF,심플 엣지 드레스_(2color),107100,39,https://www.ssfshop.com/LOVLOV/GR1M26051196999/good
-SSF,[조거팬츠] 올데이 워터 리펠런트 팬츠_(2color),85320,46,https://www.ssfshop.com/LOVLOV/GR1M26051197009/good
-SSF,프렌치 카라 드레스_WHITE,99140,39,https://www.ssfshop.com/LOVLOV/GR1M26051196891/good
-SSF,레이스 플루이드 새틴 스커트_(2color),81790,36,https://www.ssfshop.com/LOVLOV/GR1M26051197299/good
-SSF,포멀 핀스트라이프 밴딩 팬츠_GREY,84450,39,https://www.ssfshop.com/LOVLOV/GR1M26051197292/good
-SSF,에이라인 벨티드 스코트_(2color),99900,33,https://www.ssfshop.com/LOVLOV/GR1M26051196853/good
-SSF,쏘 쿨 밴딩 팬츠_BLUE STRIPE,52860,47,https://www.ssfshop.com/LOVLOV/GR1M26050792864/good
-SSF,[2차 리오더] 오버핏 싱글 자켓_(2color),133920,46,https://www.ssfshop.com/LOVLOV/GR1M26032636108/good
-SSF,[3차 리오더] 소프트 타이넥 니트_(3color),45280,39,https://www.ssfshop.com/LOVLOV/GR1M26032636141/good
-SSF,[지구PICK][3차 리오더] 리파인드 워크 자켓_IVORY,100520,34,https://www.ssfshop.com/LOVLOV/GR1M26032636129/good
-SSF,[3차 리오더] 골든 트위드 자켓,146510,34,https://www.ssfshop.com/LOVLOV/GR1M26032635350/good
-SSF,코지 로브 자수 플리스_CHARCOAL,126360,30,https://www.ssfshop.com/LOVLOV/GR1M26020349643/good
-SSF,[2차 리오더] 퍼스트 모먼트 미니 드레스_(2color),110370,34,https://www.ssfshop.com/LOVLOV/GR1M26032635291/good
-SSF,[2차 리오더] 이지 랩 팬츠_BLACK,44280,46,https://www.ssfshop.com/LOVLOV/GR1M26032635212/good
-SSF,[5차 리오더] 이지 저지 스커트_(2color),60870,32,https://www.ssfshop.com/LOVLOV/GR1M26032635058/good
-SSF,[3차 리오더] 루즈 슬럽 티_(3color),40350,32,https://www.ssfshop.com/LOVLOV/GR1M26032635494/good
-SSF,[3차 리오더] 오드리 드레스_BLACK,132010,32,https://www.ssfshop.com/LOVLOV/GR1M26032534534/good
-SSF,[2차 리오더] 멀티 카고 팬츠_(2color),79480,42,https://www.ssfshop.com/LOVLOV/GR1M26032635856/good
-SSF,[2차 리오더] 소프트 볼륨 블라우스,86260,36,https://www.ssfshop.com/LOVLOV/GR1M26032636195/good
-SSF,[지구PICK][3차 리오더] 이지 투웨이 스웻 조거_(2color),58320,46,https://www.ssfshop.com/LOVLOV/GR1M26032635121/good
-SSF,[2차 리오더] 스테이 웜 플리스,111610,30,https://www.ssfshop.com/LOVLOV/GR1M26020349642/good
-SSF,[2차 리오더] 러블리 코튼 스커트_WHITE,84090,34,https://www.ssfshop.com/LOVLOV/GR1M26032636164/good
-SSF,[3차 리오더] 데일리 아카이브 트렌치 코트_(3color),174420,32,https://www.ssfshop.com/LOVLOV/GR1M26032534387/good
-SSF,[지구PICK][3차 리오더] 클래식 인디고 데님_INDIGO,63180,46,https://www.ssfshop.com/LOVLOV/GR1M26032534546/good
-SSF,[2차 리오더] 뉴 드레이핑 스커트_(2color),66090,39,https://www.ssfshop.com/LOVLOV/GR1M26032636069/good
-SSF,[2차 리오더] 애티튜드 레이어 셔츠_(2color),78840,34,https://www.ssfshop.com/LOVLOV/GR1M26032534525/good
-SSF,[2차 리오더] 투웨이 셔링 드레스_(2color),104790,36,https://www.ssfshop.com/LOVLOV/GR1M26032636159/good
-SSF,[3차 리오더] 모던 사파리 자켓_BLACK,169630,32,https://www.ssfshop.com/LOVLOV/GR1M26032635482/good
-SSF,[12차 리오더] 마이 애티튜드 브이넥 니트_(4color),60850,38,https://www.ssfshop.com/LOVLOV/GR1M26020959093/good
-SSF,[2차 리오더] 뉴 드레이핑 셔츠_(2color),73440,39,https://www.ssfshop.com/LOVLOV/GR1M26032636063/good
-SSF,[2차 리오더] 오버핏 스트라이프 셔츠_BLUE STRIPE,59940,46,https://www.ssfshop.com/LOVLOV/GR1M26032636118/good
-SSF,[5차 리오더] 라이트 브레이커 점퍼,121750,32,https://www.ssfshop.com/LOVLOV/GR1M26032635451/good
-SSF,[3차 리오더] 마이 웜 베스트_(리버시블),108070,32,https://www.ssfshop.com/LOVLOV/GR1M26011527077/good
-SSF,[4차 리오더] 스노우퍼 블루종_LIGHT BEIGE,119570,34,https://www.ssfshop.com/LOVLOV/GR1M25122497976/good
-SSF,[7차 리오더] 스노우블룸 집업,117360,28,https://www.ssfshop.com/LOVLOV/GR1M25122497979/good
-SSF,[3차 리오더] 갱스부르 시어링 무스탕 베스트_LATTE,328500,10,https://www.ssfshop.com/LOVLOV/GR1M25122397548/good
-SSF,[5차 리오더] 코코아 체크 셔츠_BLUE,71820,32,https://www.ssfshop.com/LOVLOV/GR1M25123105660/good
-SSF,[13차 리오더] 로브 빅 심볼 후디_(4color),60870,32,https://www.ssfshop.com/LOVLOV/GR1M26011526945/good
-SSF,스트라이프 코지 로브_(2color),129270,32,https://www.ssfshop.com/LOVLOV/GR1M25123105616/good
-SSF,[4차 리오더] 소프트 스트라이프 티_(2color),40350,32,https://www.ssfshop.com/LOVLOV/GR1M26011526929/good
-SSF,[8차 리오더] 윈터 쿨 스트라이프 티셔츠_(2color),60870,32,https://www.ssfshop.com/LOVLOV/GR1M25123105659/good
-SSF,[4차 리오더] 윈터 조이풀 체크 셔츠,71820,32,https://www.ssfshop.com/LOVLOV/GR1M25123105692/good
-SSF,더 러버스 로브,129270,32,https://www.ssfshop.com/LOVLOV/GR1M25123105647/good
-SSF,체크 로브 코트,129270,32,https://www.ssfshop.com/LOVLOV/GR1M25123105652/good
-SSF,[6차 리오더] 슬림코드 커브드 팬츠_(2color),87550,32,https://www.ssfshop.com/LOVLOV/GR1M25122397519/good
-SSF,[4차 리오더] 소프트 히트 레깅스_(2color),28720,24,https://www.ssfshop.com/LOVLOV/GR1M25123105729/good
-SSF,롱 핏 슬랙스_(2color),33400,74,https://www.ssfshop.com/LOVLOV/GR1M25122397844/good
-SSF,[8차 리오더] 웜 터치 릴렉스 조거_(3color),54030,32,https://www.ssfshop.com/LOVLOV/GR1M25123105713/good
-SSF,[7차 리오더] 조이풀 체크 셔츠_(2color),65660,32,https://www.ssfshop.com/LOVLOV/GR1M25122497983/good
-SSF,[8차 리오더] 100% 울 브이넥 니트_(3color),93960,35,https://www.ssfshop.com/LOVLOV/GR1M25123105731/good
-SSF,라인플로우 팬츠_(2color),28180,74,https://www.ssfshop.com/LOVLOV/GR1M25102411427/good
-SSF,[9차 리오더] 마이 시그니처 니트_(3color),66150,33,https://www.ssfshop.com/LOVLOV/GR1M25102410702/good
-SSF,울 코지 비니_(3color),26670,32,https://www.ssfshop.com/LOVLOV/GR1M25102411833/good
-SSF,마이 코지 후디_(2color),42620,67,https://www.ssfshop.com/LOVLOV/GR1M25102410481/good
-SSF,듀얼 무드 데님_(2color),25570,74,https://www.ssfshop.com/LOVLOV/GR1M25102411618/good
-SSF,소프트 스트럭쳐 팬츠_MELANGE GREY,31050,78,https://www.ssfshop.com/LOVLOV/GR1M25102411732/good
-SSF,웜 브리즈 데님,106200,10,https://www.ssfshop.com/LOVLOV/GR1M25102411556/good
-SSF,[20차 리오더] 마이 조이풀 셔츠_(3color),53870,44,https://www.ssfshop.com/LOVLOV/GR1M25102410839/good
-SSF,마이 카라 스웻_(2color),63030,39,https://www.ssfshop.com/LOVLOV/GR1M25102411346/good
-SSF,CANDYS LOVELY BLOUSE,51260,42,https://www.ssfshop.com/LOVLOV/GR1M25062024933/good
-SSF,써머베일 가디건_(3color),48340,39,https://www.ssfshop.com/LOVLOV/GR1M25081355186/good
-SSF,[20차 리오더] 마이 조이풀 셔츠_(2color),53870,34,https://www.ssfshop.com/LOVLOV/GR1M25050966085/good
-SSF,[11차 리오더][사이즈 추가] 쏘 쿨 밴딩 팬츠_(2color),52860,41,https://www.ssfshop.com/LOVLOV/GR1M25050966116/good
-SSF,[지구PICK] 쏘 베이직 티셔츠_(6color),29480,30,https://www.ssfshop.com/LOVLOV/GR1M25050966073/good
-SSF,[다연PICK] [컬러 추가] 미드웨이 립 탱크_(6color),21880,32,https://www.ssfshop.com/LOVLOV/GR1M25050966151/good
-SSF,소프트 틴트 삭스_(6color),5810,32,https://www.ssfshop.com/LOVLOV/GR1M25050859298/good
-SSF,[7차 리오더] 쏘 라이트 와이드 데님_LIGHT BLUE,63720,46,https://www.ssfshop.com/LOVLOV/GR1M25050966105/good
-SSF,링클 프리 셔츠_(2color),30630,67,https://www.ssfshop.com/LOVLOV/GR1M25032074411/good
-SSF,러블리 샤 스커트_(2color),20350,74,https://www.ssfshop.com/LOVLOV/GR1M25032074646/good
-SSF,플리츠 미니 스커트_(2color),28180,74,https://www.ssfshop.com/LOVLOV/GR1M25032074660/good
-SSF,[5차 리오더] 비 마인 베어 티셔츠_(4color),26460,46,https://www.ssfshop.com/LOVLOV/GR1M25032074396/good
-SSF,심플 펀칭 삭스_(4color),5130,32,https://www.ssfshop.com/LOVLOV/GR1M25032074698/good
-SSF,로브 시그니처 볼캡_(3color),29980,39,https://www.ssfshop.com/LOVLOV/GR1M25032074674/good
-SSF,새틴 레이스 트림 스커트_(2color),22180,74,https://www.ssfshop.com/LOVLOV/GR1M25032074650/good
-SSF,텐셀 홀터 넥 탑_(4color),21880,32,https://www.ssfshop.com/LOVLOV/GR1M25032074394/good
-SSF,마이 애티튜드 하프 슬리브 니트 탑_(2color),32430,52,https://www.ssfshop.com/LOVLOV/GR1M25032074611/good
-SSF,샌디 파이핑 점퍼_(3color),45950,67,https://www.ssfshop.com/LOVLOV/GR1M25032074391/good
-SSF,데일리 스크런치_(2color),17740,39,https://www.ssfshop.com/LOVLOV/GR1M25032074696/good
-SSF,이지 조거 (S/S ver.)_(3color),22970,67,https://www.ssfshop.com/LOVLOV/GR1M25011715489/good
-SSF,노튼 컬러 셔츠_(4color),25970,67,https://www.ssfshop.com/LOVLOV/GR1M25011714537/good
-SSF,이지 스웻 (S/S ver)_(3color),19640,67,https://www.ssfshop.com/LOVLOV/GR1M25011715470/good
-SSF,아뜰리에 레이스 트랙 팬츠_(2color),32630,67,https://www.ssfshop.com/LOVLOV/GR1M25011715513/good
-SSF,베노시 데님 셔츠_(2color),29630,67,https://www.ssfshop.com/LOVLOV/GR1M25011714369/good
-SSF,로브 패치 립 티셔츠_(2color),15390,74,https://www.ssfshop.com/LOVLOV/GR1M25011715065/good
-SSF,[4차 리오더] 슬림 부츠컷 데님_LIGHT BLUE,63720,46,https://www.ssfshop.com/LOVLOV/GR1M25011715667/good
-SSF,레이스 슬립 원피스,33660,74,https://www.ssfshop.com/LOVLOV/GR1M25011715539/good
-SSF,보니 버블 스커트_(2color),30790,74,https://www.ssfshop.com/LOVLOV/GR1M25011715520/good
-SSF,데일리 삭스_(2color),8200,32,https://www.ssfshop.com/LOVLOV/GR1M25011715928/good
-SSF,라무르 티셔츠_(3color),15390,74,https://www.ssfshop.com/LOVLOV/GR1M25011714738/good
-SSF,GAINSBOURG SHEARLING MUSTANG VEST,310500,10,https://www.ssfshop.com/LOVLOV/GR1M24101481287/good
-SSF,NEW ORIGINAL STRAIGHT DENIM,68040,37,https://www.ssfshop.com/LOVLOV/GR1M24091197184/good
-SSF,EASY WARM BALACLAVA,46800,10,https://www.ssfshop.com/LOVLOV/GR1M24101481184/good
-SSF,EASY FORMAL PANTS,78480,28,https://www.ssfshop.com/LOVLOV/GR1M24091197180/good
-SSF,FINE WOOL STRING KNIT,48060,46,https://www.ssfshop.com/LOVLOV/GR1M24091196980/good
-SSF,[22차리오더][컬러추가] 텐셀 에센셜 탑_(7color),23940,37,https://www.ssfshop.com/LOVLOV/GR1M24031190178/good
-SSF,WELCOME HOME SWEAT,35910,49,https://www.ssfshop.com/LOVLOV/GR1M24031190194/good
-SSF,COOL STRIPE T-SHIRT,31370,37,https://www.ssfshop.com/LOVLOV/GR1M24031190196/good
-SSF,NEW LOV WIDE DENIM,68040,37,https://www.ssfshop.com/LOVLOV/GR1M24031961570/good
-SSF,SEMI WIDE SLIT PANTS,68040,37,https://www.ssfshop.com/LOVLOV/GR1M24031190182/good
-SSF,SLIM HALF PANTS,44910,38,https://www.ssfshop.com/LOVLOV/GR1M24031190184/good
-SSF,EASY SPAN PANTS,49770,37,https://www.ssfshop.com/LOVLOV/GR1M24031190183/good
+SSF,조이풀 스트라이프 팬츠_OAT BLUE STRIPE,77620,,https://www.ssfshop.com/LOVLOV/GR1M26072254941/good
+SSF,컬러 팝 가디건_(3color),50480,,https://www.ssfshop.com/LOVLOV/GR1M26072254935/good
+SSF,소프트 서머 체크 셔츠_(2color),71150,,https://www.ssfshop.com/LOVLOV/GR1M26060115571/good
+SSF,라운드 코인 퍼스_(2color),17100,,https://www.ssfshop.com/LOVLOV/GR1M26061022299/good
+SSF,"엔벨로프 미니 월렛_(RED,OCEAN BLUE)",25990,,https://www.ssfshop.com/LOVLOV/GR1M26061022311/good
+SSF,하프문 글라스 홀더_(2color),17100,,https://www.ssfshop.com/LOVLOV/GR1M26061022294/good
+SSF,"엔벨로프 미니 월렛_(BLACK, SILVER)",43090,,https://www.ssfshop.com/LOVLOV/GR1M26061022303/good
+SSF,[다연PICK][여름ver] 라이트 브리즈 점퍼_(2color),110370,,https://www.ssfshop.com/LOVLOV/GR1M26060115448/good
+SSF,루즈 드롭 니트_(2color),61930,,https://www.ssfshop.com/LOVLOV/GR1M26060115477/good
+SSF,[서현PICK] 소프트 집업 후디_(2color),90660,,https://www.ssfshop.com/LOVLOV/GR1M26060115588/good
+SSF,[서현PICK] 소프트 조거 쇼츠_(2color),48340,,https://www.ssfshop.com/LOVLOV/GR1M26060115556/good
+SSF,트위스트 실루엣 롱 티_(3color),36130,,https://www.ssfshop.com/LOVLOV/GR1M26060115607/good
+SSF,핀스트라이프 레이스 트림 쇼츠_GREY STRIPE,54460,,https://www.ssfshop.com/LOVLOV/GR1M26060115516/good
+SSF,페이즐리 패치워크 로브_NAVY,114910,,https://www.ssfshop.com/LOVLOV/GR1M26052007364/good
+SSF,플라워 자가드 서머 가디건_(2color),59970,,https://www.ssfshop.com/LOVLOV/GR1M26052007349/good
+SSF,블루 스트라이프 러플 블라우스_BLUE STRIPE,100520,,https://www.ssfshop.com/LOVLOV/GR1M26052007210/good
+SSF,아일렛 웨이브 로브 블라우스_IVORY,72200,,https://www.ssfshop.com/LOVLOV/GR1M26052007306/good
+SSF,블루 체크 에이프런 슬립 드레스_NAVY,95270,,https://www.ssfshop.com/LOVLOV/GR1M26052007189/good
+SSF,스트레이트 넥 슬립 탑_(2color),23250,,https://www.ssfshop.com/LOVLOV/GR1M26052007383/good
+SSF,심플 체크 셔츠_(2color),71150,,https://www.ssfshop.com/LOVLOV/GR1M26052007388/good
+SSF,크리스피 러플 블라우스_IVORY,93150,,https://www.ssfshop.com/LOVLOV/GR1M26052007222/good
+SSF,[기장선택가능] 슬림 카프리 팬츠_BLACK,78330,,https://www.ssfshop.com/LOVLOV/GR1M26052007401/good
+SSF,쿨 터치 스트레치 링거 티_(2color),39150,,https://www.ssfshop.com/LOVLOV/GR1M26052007219/good
+SSF,아일렛 볼륨 블라우스_IVORY,69150,,https://www.ssfshop.com/LOVLOV/GR1M26052007284/good
+SSF,플라워 크로셰 니트 티_WHITE,38550,,https://www.ssfshop.com/LOVLOV/GR1M26052007328/good
+SSF,블루 체크 파자마 팬츠_NAVY,72210,,https://www.ssfshop.com/LOVLOV/GR1M26052007198/good
+SSF,레트로 스트라이프 립 티_(2color),42220,,https://www.ssfshop.com/LOVLOV/GR1M26052007372/good
+SSF,딥 브이넥 니트_(2color),49930,,https://www.ssfshop.com/LOVLOV/GR1M26051197019/good
+SSF,심플 엣지 드레스_(2color),107100,,https://www.ssfshop.com/LOVLOV/GR1M26051196999/good
+SSF,[조거팬츠] 올데이 워터 리펠런트 팬츠_(2color),85320,,https://www.ssfshop.com/LOVLOV/GR1M26051197009/good
+SSF,프렌치 카라 드레스_WHITE,99140,,https://www.ssfshop.com/LOVLOV/GR1M26051196891/good
+SSF,레이스 플루이드 새틴 스커트_(2color),81790,,https://www.ssfshop.com/LOVLOV/GR1M26051197299/good
+SSF,포멀 핀스트라이프 밴딩 팬츠_GREY,84450,,https://www.ssfshop.com/LOVLOV/GR1M26051197292/good
+SSF,에이라인 벨티드 스코트_(2color),99900,,https://www.ssfshop.com/LOVLOV/GR1M26051196853/good
+SSF,쏘 쿨 밴딩 팬츠_BLUE STRIPE,52860,,https://www.ssfshop.com/LOVLOV/GR1M26050792864/good
+SSF,[2차 리오더] 오버핏 싱글 자켓_(2color),133920,,https://www.ssfshop.com/LOVLOV/GR1M26032636108/good
+SSF,[3차 리오더] 소프트 타이넥 니트_(3color),45280,,https://www.ssfshop.com/LOVLOV/GR1M26032636141/good
+SSF,[지구PICK][3차 리오더] 리파인드 워크 자켓_IVORY,100520,,https://www.ssfshop.com/LOVLOV/GR1M26032636129/good
+SSF,[3차 리오더] 골든 트위드 자켓,146510,,https://www.ssfshop.com/LOVLOV/GR1M26032635350/good
+SSF,코지 로브 자수 플리스_CHARCOAL,126360,,https://www.ssfshop.com/LOVLOV/GR1M26020349643/good
+SSF,[2차 리오더] 퍼스트 모먼트 미니 드레스_(2color),110370,,https://www.ssfshop.com/LOVLOV/GR1M26032635291/good
+SSF,[2차 리오더] 이지 랩 팬츠_BLACK,44280,,https://www.ssfshop.com/LOVLOV/GR1M26032635212/good
+SSF,[5차 리오더] 이지 저지 스커트_(2color),60870,,https://www.ssfshop.com/LOVLOV/GR1M26032635058/good
+SSF,[3차 리오더] 루즈 슬럽 티_(3color),40350,,https://www.ssfshop.com/LOVLOV/GR1M26032635494/good
+SSF,[3차 리오더] 오드리 드레스_BLACK,132010,,https://www.ssfshop.com/LOVLOV/GR1M26032534534/good
+SSF,[2차 리오더] 멀티 카고 팬츠_(2color),79480,,https://www.ssfshop.com/LOVLOV/GR1M26032635856/good
+SSF,[2차 리오더] 소프트 볼륨 블라우스,86260,,https://www.ssfshop.com/LOVLOV/GR1M26032636195/good
+SSF,[지구PICK][3차 리오더] 이지 투웨이 스웻 조거_(2color),58320,,https://www.ssfshop.com/LOVLOV/GR1M26032635121/good
+SSF,[2차 리오더] 스테이 웜 플리스,111610,,https://www.ssfshop.com/LOVLOV/GR1M26020349642/good
+SSF,[2차 리오더] 러블리 코튼 스커트_WHITE,84090,,https://www.ssfshop.com/LOVLOV/GR1M26032636164/good
+SSF,[3차 리오더] 데일리 아카이브 트렌치 코트_(3color),174420,,https://www.ssfshop.com/LOVLOV/GR1M26032534387/good
+SSF,[지구PICK][3차 리오더] 클래식 인디고 데님_INDIGO,63180,,https://www.ssfshop.com/LOVLOV/GR1M26032534546/good
+SSF,[2차 리오더] 뉴 드레이핑 스커트_(2color),66090,,https://www.ssfshop.com/LOVLOV/GR1M26032636069/good
+SSF,[2차 리오더] 애티튜드 레이어 셔츠_(2color),78840,,https://www.ssfshop.com/LOVLOV/GR1M26032534525/good
+SSF,[2차 리오더] 투웨이 셔링 드레스_(2color),104790,,https://www.ssfshop.com/LOVLOV/GR1M26032636159/good
+SSF,[3차 리오더] 모던 사파리 자켓_BLACK,169630,,https://www.ssfshop.com/LOVLOV/GR1M26032635482/good
+SSF,[12차 리오더] 마이 애티튜드 브이넥 니트_(4color),60850,,https://www.ssfshop.com/LOVLOV/GR1M26020959093/good
+SSF,[2차 리오더] 뉴 드레이핑 셔츠_(2color),73440,,https://www.ssfshop.com/LOVLOV/GR1M26032636063/good
+SSF,[2차 리오더] 오버핏 스트라이프 셔츠_BLUE STRIPE,59940,,https://www.ssfshop.com/LOVLOV/GR1M26032636118/good
+SSF,[5차 리오더] 라이트 브레이커 점퍼,121750,,https://www.ssfshop.com/LOVLOV/GR1M26032635451/good
+SSF,[3차 리오더] 마이 웜 베스트_(리버시블),108070,,https://www.ssfshop.com/LOVLOV/GR1M26011527077/good
+SSF,[4차 리오더] 스노우퍼 블루종_LIGHT BEIGE,119570,,https://www.ssfshop.com/LOVLOV/GR1M25122497976/good
+SSF,[7차 리오더] 스노우블룸 집업,117360,,https://www.ssfshop.com/LOVLOV/GR1M25122497979/good
+SSF,[3차 리오더] 갱스부르 시어링 무스탕 베스트_LATTE,328500,,https://www.ssfshop.com/LOVLOV/GR1M25122397548/good
+SSF,[5차 리오더] 코코아 체크 셔츠_BLUE,71820,,https://www.ssfshop.com/LOVLOV/GR1M25123105660/good
+SSF,[13차 리오더] 로브 빅 심볼 후디_(4color),60870,,https://www.ssfshop.com/LOVLOV/GR1M26011526945/good
+SSF,스트라이프 코지 로브_(2color),129270,,https://www.ssfshop.com/LOVLOV/GR1M25123105616/good
+SSF,[4차 리오더] 소프트 스트라이프 티_(2color),40350,,https://www.ssfshop.com/LOVLOV/GR1M26011526929/good
+SSF,[8차 리오더] 윈터 쿨 스트라이프 티셔츠_(2color),60870,,https://www.ssfshop.com/LOVLOV/GR1M25123105659/good
+SSF,[4차 리오더] 윈터 조이풀 체크 셔츠,71820,,https://www.ssfshop.com/LOVLOV/GR1M25123105692/good
+SSF,더 러버스 로브,129270,,https://www.ssfshop.com/LOVLOV/GR1M25123105647/good
+SSF,체크 로브 코트,129270,,https://www.ssfshop.com/LOVLOV/GR1M25123105652/good
+SSF,[6차 리오더] 슬림코드 커브드 팬츠_(2color),87550,,https://www.ssfshop.com/LOVLOV/GR1M25122397519/good
+SSF,[4차 리오더] 소프트 히트 레깅스_(2color),28720,,https://www.ssfshop.com/LOVLOV/GR1M25123105729/good
+SSF,롱 핏 슬랙스_(2color),33400,,https://www.ssfshop.com/LOVLOV/GR1M25122397844/good
+SSF,[8차 리오더] 웜 터치 릴렉스 조거_(3color),54030,,https://www.ssfshop.com/LOVLOV/GR1M25123105713/good
+SSF,[7차 리오더] 조이풀 체크 셔츠_(2color),65660,,https://www.ssfshop.com/LOVLOV/GR1M25122497983/good
+SSF,[8차 리오더] 100% 울 브이넥 니트_(3color),93960,,https://www.ssfshop.com/LOVLOV/GR1M25123105731/good
+SSF,라인플로우 팬츠_(2color),28180,,https://www.ssfshop.com/LOVLOV/GR1M25102411427/good
+SSF,[9차 리오더] 마이 시그니처 니트_(3color),66150,,https://www.ssfshop.com/LOVLOV/GR1M25102410702/good
+SSF,울 코지 비니_(3color),26670,,https://www.ssfshop.com/LOVLOV/GR1M25102411833/good
+SSF,마이 코지 후디_(2color),42620,,https://www.ssfshop.com/LOVLOV/GR1M25102410481/good
+SSF,듀얼 무드 데님_(2color),25570,,https://www.ssfshop.com/LOVLOV/GR1M25102411618/good
+SSF,소프트 스트럭쳐 팬츠_MELANGE GREY,31050,,https://www.ssfshop.com/LOVLOV/GR1M25102411732/good
+SSF,웜 브리즈 데님,106200,,https://www.ssfshop.com/LOVLOV/GR1M25102411556/good
+SSF,[20차 리오더] 마이 조이풀 셔츠_(3color),53870,,https://www.ssfshop.com/LOVLOV/GR1M25102410839/good
+SSF,마이 카라 스웻_(2color),63030,,https://www.ssfshop.com/LOVLOV/GR1M25102411346/good
+SSF,CANDYS LOVELY BLOUSE,51260,,https://www.ssfshop.com/LOVLOV/GR1M25062024933/good
+SSF,써머베일 가디건_(3color),48340,,https://www.ssfshop.com/LOVLOV/GR1M25081355186/good
+SSF,[20차 리오더] 마이 조이풀 셔츠_(2color),53870,,https://www.ssfshop.com/LOVLOV/GR1M25050966085/good
+SSF,[11차 리오더][사이즈 추가] 쏘 쿨 밴딩 팬츠_(2color),52860,,https://www.ssfshop.com/LOVLOV/GR1M25050966116/good
+SSF,[지구PICK] 쏘 베이직 티셔츠_(6color),29480,,https://www.ssfshop.com/LOVLOV/GR1M25050966073/good
+SSF,[다연PICK] [컬러 추가] 미드웨이 립 탱크_(6color),21880,,https://www.ssfshop.com/LOVLOV/GR1M25050966151/good
+SSF,소프트 틴트 삭스_(6color),5810,,https://www.ssfshop.com/LOVLOV/GR1M25050859298/good
+SSF,[7차 리오더] 쏘 라이트 와이드 데님_LIGHT BLUE,63720,,https://www.ssfshop.com/LOVLOV/GR1M25050966105/good
+SSF,링클 프리 셔츠_(2color),30630,,https://www.ssfshop.com/LOVLOV/GR1M25032074411/good
+SSF,러블리 샤 스커트_(2color),20350,,https://www.ssfshop.com/LOVLOV/GR1M25032074646/good
+SSF,플리츠 미니 스커트_(2color),28180,,https://www.ssfshop.com/LOVLOV/GR1M25032074660/good
+SSF,[5차 리오더] 비 마인 베어 티셔츠_(4color),26460,,https://www.ssfshop.com/LOVLOV/GR1M25032074396/good
+SSF,심플 펀칭 삭스_(4color),5130,,https://www.ssfshop.com/LOVLOV/GR1M25032074698/good
+SSF,로브 시그니처 볼캡_(3color),29980,,https://www.ssfshop.com/LOVLOV/GR1M25032074674/good
+SSF,새틴 레이스 트림 스커트_(2color),22180,,https://www.ssfshop.com/LOVLOV/GR1M25032074650/good
+SSF,텐셀 홀터 넥 탑_(4color),21880,,https://www.ssfshop.com/LOVLOV/GR1M25032074394/good
+SSF,마이 애티튜드 하프 슬리브 니트 탑_(2color),32430,,https://www.ssfshop.com/LOVLOV/GR1M25032074611/good
+SSF,샌디 파이핑 점퍼_(3color),45950,,https://www.ssfshop.com/LOVLOV/GR1M25032074391/good
+SSF,데일리 스크런치_(2color),17740,,https://www.ssfshop.com/LOVLOV/GR1M25032074696/good
+SSF,이지 조거 (S/S ver.)_(3color),22970,,https://www.ssfshop.com/LOVLOV/GR1M25011715489/good
+SSF,노튼 컬러 셔츠_(4color),25970,,https://www.ssfshop.com/LOVLOV/GR1M25011714537/good
+SSF,이지 스웻 (S/S ver)_(3color),19640,,https://www.ssfshop.com/LOVLOV/GR1M25011715470/good
+SSF,아뜰리에 레이스 트랙 팬츠_(2color),32630,,https://www.ssfshop.com/LOVLOV/GR1M25011715513/good
+SSF,베노시 데님 셔츠_(2color),29630,,https://www.ssfshop.com/LOVLOV/GR1M25011714369/good
+SSF,로브 패치 립 티셔츠_(2color),15390,,https://www.ssfshop.com/LOVLOV/GR1M25011715065/good
+SSF,[4차 리오더] 슬림 부츠컷 데님_LIGHT BLUE,63720,,https://www.ssfshop.com/LOVLOV/GR1M25011715667/good
+SSF,레이스 슬립 원피스,33660,,https://www.ssfshop.com/LOVLOV/GR1M25011715539/good
+SSF,보니 버블 스커트_(2color),30790,,https://www.ssfshop.com/LOVLOV/GR1M25011715520/good
+SSF,데일리 삭스_(2color),8200,,https://www.ssfshop.com/LOVLOV/GR1M25011715928/good
+SSF,라무르 티셔츠_(3color),15390,,https://www.ssfshop.com/LOVLOV/GR1M25011714738/good
+SSF,GAINSBOURG SHEARLING MUSTANG VEST,310500,,https://www.ssfshop.com/LOVLOV/GR1M24101481287/good
+SSF,NEW ORIGINAL STRAIGHT DENIM,68040,,https://www.ssfshop.com/LOVLOV/GR1M24091197184/good
+SSF,EASY WARM BALACLAVA,46800,,https://www.ssfshop.com/LOVLOV/GR1M24101481184/good
+SSF,EASY FORMAL PANTS,78480,,https://www.ssfshop.com/LOVLOV/GR1M24091197180/good
+SSF,FINE WOOL STRING KNIT,48060,,https://www.ssfshop.com/LOVLOV/GR1M24091196980/good
+SSF,[22차리오더][컬러추가] 텐셀 에센셜 탑_(7color),23940,,https://www.ssfshop.com/LOVLOV/GR1M24031190178/good
+SSF,WELCOME HOME SWEAT,35910,,https://www.ssfshop.com/LOVLOV/GR1M24031190194/good
+SSF,COOL STRIPE T-SHIRT,31370,,https://www.ssfshop.com/LOVLOV/GR1M24031190196/good
+SSF,NEW LOV WIDE DENIM,68040,,https://www.ssfshop.com/LOVLOV/GR1M24031961570/good
+SSF,SEMI WIDE SLIT PANTS,68040,,https://www.ssfshop.com/LOVLOV/GR1M24031190182/good
+SSF,SLIM HALF PANTS,44910,,https://www.ssfshop.com/LOVLOV/GR1M24031190184/good
+SSF,EASY SPAN PANTS,49770,,https://www.ssfshop.com/LOVLOV/GR1M24031190183/good
 롯데온,[시온PICK]밀키 블룸 퍼 자켓_CREAM BEIGE,141040,31,https://www.lotteon.com/p/product/LO2785107244
 롯데온,마이 시어링 무스탕_CLOUDY CREAM,220960,43,https://www.lotteon.com/p/product/LO2804372413
-롯데온,[승주PICK] 스너그 하이넥 퍼 자켓_MISTY BEIGE,154760,37,https://www.lotteon.com/p/product/LO2804374031
+롯데온,[승주PICK] 스너그 하이넥 퍼 자켓_MISTY BEIGE,148800,40,https://www.lotteon.com/p/product/LO2804374031
 롯데온,[시온PICK][울100] 오웬 울 하프 코트_MELANGE GREY,179720,37,https://www.lotteon.com/p/product/LO2785082881
-롯데온,[12월 22일 순차출고][영은 PICK][울100] 모엘 하이넥 울 롱 코트_MELANGE GREY,143000,48,https://www.lotteon.com/p/product/LO2785087696
-롯데온,플러쉬 퍼 하프 코트_OATMEAL BEIGE,137760,32,https://www.lotteon.com/p/product/LO2785105089
+롯데온,[12월 24일 순차출고][영은 PICK][울100] 모엘 하이넥 울 롱 코트_MELANGE GREY,143000,48,https://www.lotteon.com/p/product/LO2785087696
+롯데온,플러쉬 퍼 하프 코트_OATMEAL BEIGE,114800,44,https://www.lotteon.com/p/product/LO2785105089
 롯데온,"[영은,혜진PICK] [9차 리오더] 마이 시그니처 니트_(3color)",54100,44,https://www.lotteon.com/p/product/LO2589826132
 롯데온,[다연PICK] 스컬프트 드레이핑 니트_(3color),45000,40,https://www.lotteon.com/p/product/LO2761061791
 롯데온,[10차 리오더] 100% 울 브이넥 니트_(3color),85840,40,https://www.lotteon.com/p/product/LO2597747963
@@ -568,7 +728,7 @@ SSF,EASY SPAN PANTS,49770,37,https://www.ssfshop.com/LOVLOV/GR1M24031190183/good
 롯데온,[이나PICK] 샤기 리버시블 스트링 무스탕_MAUVE GREY,152320,36,https://www.lotteon.com/p/product/LO2824751290
 롯데온,[5차 리오더] 어텐션 팬츠_BLACK,38020,47,https://www.lotteon.com/p/product/LO2824014408
 롯데온,멜팅스커트_(2color),41720,47,https://www.lotteon.com/p/product/LO2824007969
-롯데온,퍼 라인 엠에이원 자켓_CREAM,112900,32,https://www.lotteon.com/p/product/LO2824004296
+롯데온,퍼 라인 엠에이원 자켓_CREAM,106180,36,https://www.lotteon.com/p/product/LO2824004296
 롯데온,컷 아웃 플로우 티_MELANGE GREY,34950,37,https://www.lotteon.com/p/product/LO2798552878
 롯데온,하프넥 리버시블 무스탕_BLACK,154230,35,https://www.lotteon.com/p/product/LO2798266325
 롯데온,[이환PICK][4차 리오더] 프렌치 트위드 자켓_BLACK,142800,40,https://www.lotteon.com/p/product/LO2760997176
@@ -580,11 +740,11 @@ SSF,EASY SPAN PANTS,49770,37,https://www.ssfshop.com/LOVLOV/GR1M24031190183/good
 롯데온,[혜진PICK] [7차 리오더] 스노우블룸 집업_BROWN,96500,40,https://www.lotteon.com/p/product/LO2590091811
 롯데온,노튼 컬러 셔츠_(4color),23720,69,https://www.lotteon.com/p/product/LO2590280202
 롯데온,[혜진PICK] [8차 리오더] 웜 터치 릴렉스 조거_(3color),47400,40,https://www.lotteon.com/p/product/LO2597728371
-롯데온,퍼 라인 엠에이원 자켓_KHAKI,112900,32,https://www.lotteon.com/p/product/LO2785108675
+롯데온,퍼 라인 엠에이원 자켓_KHAKI,106180,36,https://www.lotteon.com/p/product/LO2785108675
 롯데온,마이 애티튜드 하프 슬리브 니트 탑_(2color),29380,56,https://www.lotteon.com/p/product/LO2595008171
 롯데온,파인 울 스트링 니트_(2color),27060,69,https://www.lotteon.com/p/product/LO2589784981
 롯데온,마이 시어링 무스탕_ASH GREY,220960,43,https://www.lotteon.com/p/product/LO2785115728
-롯데온,퍼 라인 엠에이원 자켓_BLACK,112900,32,https://www.lotteon.com/p/product/LO2785109385
+롯데온,퍼 라인 엠에이원 자켓_BLACK,106180,36,https://www.lotteon.com/p/product/LO2785109385
 롯데온,마이 애티튜드 브이넥 가디건_PURPLE,58040,37,https://www.lotteon.com/p/product/LO2785302870
 롯데온,[13차 리오더] 로브 빅 심볼 후디_(4color),53400,40,https://www.lotteon.com/p/product/LO2589829619
 롯데온,[다연 PICK][기장선택가능] 글로시 벨벳 스커트_ASH BLACK,55200,40,https://www.lotteon.com/p/product/LO2761069716
